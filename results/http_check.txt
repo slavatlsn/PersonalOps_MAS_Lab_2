@@ -1,0 +1,6 @@
+240 runs; all hard invariants passed; /tmp/mas_http_results
+routine [('central', 100.0), ('contract_net', 100.0)]
+burst [('central', 58.3), ('contract_net', 58.5)]
+dynamic [('central', 88.9), ('contract_net', 89.0)]
+tight [('central', 52.1), ('contract_net', 52.2)]
+HTTP and in-process results byte-identical (runs.csv and summary.csv)

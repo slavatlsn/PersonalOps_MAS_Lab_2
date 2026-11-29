@@ -1,0 +1,6492 @@
+{
+  "mode": "central",
+  "metrics": {
+    "confirmed": 30,
+    "assigned": 30,
+    "verified": 30,
+    "approved": 3,
+    "unassigned": 0,
+    "assignment_rate": 1.0,
+    "makespan_min": 189.0,
+    "assign_latency_min": 0.3133333333333368,
+    "flow_time_min": 11.706666666666667,
+    "messages": 120,
+    "bytes": 38506,
+    "coord_cost": 2.78506,
+    "execution_cost": 149.52,
+    "utilization": 0.33661375661375664,
+    "hard_violations": 0,
+    "blocked_external": 1,
+    "duplicates": 1
+  },
+  "message_counts": {
+    "PROPOSE": 30,
+    "REQUEST": 30,
+    "AGREE": 30,
+    "RESULT": 30
+  },
+  "violations": [],
+  "tasks": [
+    {
+      "id": "T001",
+      "goal_id": "avatar",
+      "kind": "calendar",
+      "description": "Подбор свободного окна",
+      "source": "manual:mock:42:T001",
+      "release": 6,
+      "deadline": 93,
+      "duration": 13,
+      "budget": 10.44,
+      "confidence": 0.92,
+      "dependencies": [],
+      "input": {
+        "window": [
+          540,
+          720
+        ],
+        "busy": [
+          [
+            560,
+            600
+          ],
+          [
+            640,
+            660
+          ]
+        ],
+        "duration": 30
+      },
+      "status": "approved",
+      "confirmed_at": 6,
+      "priority": 3,
+      "dispatch_at": 6.1,
+      "assignment": {
+        "agent": "organizer",
+        "start": 6.2,
+        "end": 14.0,
+        "duration": 7.8,
+        "cost": 3.12,
+        "confidence": 0.98
+      },
+      "assigned_at": 6.3,
+      "result": {
+        "slot": [
+          600,
+          630
+        ],
+        "committed": false
+      },
+      "verified_at": 14.1
+    },
+    {
+      "id": "T003",
+      "goal_id": "study",
+      "kind": "calendar",
+      "description": "Подбор свободного окна",
+      "source": "manual:mock:42:T003",
+      "release": 7,
+      "deadline": 92,
+      "duration": 9,
+      "budget": 8.02,
+      "confidence": 0.92,
+      "dependencies": [],
+      "input": {
+        "window": [
+          540,
+          720
+        ],
+        "busy": [
+          [
+            560,
+            600
+          ],
+          [
+            640,
+            660
+          ]
+        ],
+        "duration": 30
+      },
+      "status": "approved",
+      "confirmed_at": 7,
+      "priority": 3,
+      "dispatch_at": 7.1,
+      "assignment": {
+        "agent": "organizer",
+        "start": 14.0,
+        "end": 19.4,
+        "duration": 5.4,
+        "cost": 2.16,
+        "confidence": 0.98
+      },
+      "assigned_at": 7.3,
+      "result": {
+        "slot": [
+          600,
+          630
+        ],
+        "committed": false
+      },
+      "verified_at": 19.5
+    },
+    {
+      "id": "T004",
+      "goal_id": "avatar",
+      "kind": "budget",
+      "description": "Проверка сметы",
+      "source": "manual:mock:42:T004",
+      "release": 8,
+      "deadline": 111,
+      "duration": 17,
+      "budget": 17.82,
+      "confidence": 0.92,
+      "dependencies": [],
+      "input": {
+        "items": [
+          {
+            "name": "Материалы",
+            "qty": 3,
+            "price": 123
+          },
+          {
+            "name": "Печать",
+            "qty": 5,
+            "price": 20
+          }
+        ]
+      },
+      "status": "awaiting_review",
+      "confirmed_at": 8,
+      "priority": 3,
+      "dispatch_at": 8.1,
+      "assignment": {
+        "agent": "analyst",
+        "start": 8.2,
+        "end": 19.25,
+        "duration": 11.05,
+        "cost": 6.0775,
+        "confidence": 0.99
+      },
+      "assigned_at": 8.3,
+      "result": {
+        "total": 469,
+        "currency": "RUB",
+        "paid": false
+      },
+      "verified_at": 19.35
+    },
+    {
+      "id": "T002",
+      "goal_id": "documents",
+      "kind": "draft",
+      "description": "Черновик письма",
+      "source": "telegram:mock:42:T002",
+      "release": 6,
+      "deadline": 76,
+      "duration": 18,
+      "budget": 14.78,
+      "confidence": 0.92,
+      "dependencies": [],
+      "input": {
+        "recipient": "Команда проекта (mock)",
+        "topic": "Статус работы 1",
+        "facts": [
+          "Прототип проверен",
+          "Нужна обратная связь"
+        ]
+      },
+      "status": "approved",
+      "confirmed_at": 9,
+      "priority": 2,
+      "dispatch_at": 9.1,
+      "assignment": {
+        "agent": "documenter",
+        "start": 9.2,
+        "end": 20.9,
+        "duration": 11.7,
+        "cost": 5.265,
+        "confidence": 0.98
+      },
+      "assigned_at": 9.3,
+      "result": {
+        "recipient": "Команда проекта (mock)",
+        "draft": "Статус работы 1\nПрототип проверен\nНужна обратная связь",
+        "sent": false
+      },
+      "verified_at": 21.0
+    },
+    {
+      "id": "T005",
+      "goal_id": "documents",
+      "kind": "calendar",
+      "description": "Подбор свободного окна",
+      "source": "telegram:mock:42:T005",
+      "release": 22,
+      "deadline": 121,
+      "duration": 10,
+      "budget": 7.53,
+      "confidence": 0.92,
+      "dependencies": [],
+      "input": {
+        "window": [
+          540,
+          720
+        ],
+        "busy": [
+          [
+            560,
+            600
+          ],
+          [
+            640,
+            660
+          ]
+        ],
+        "duration": 30
+      },
+      "status": "awaiting_review",
+      "confirmed_at": 25,
+      "priority": 2,
+      "dispatch_at": 25.1,
+      "assignment": {
+        "agent": "organizer",
+        "start": 25.2,
+        "end": 31.2,
+        "duration": 6.0,
+        "cost": 2.4,
+        "confidence": 0.98
+      },
+      "assigned_at": 25.3,
+      "result": {
+        "slot": [
+          600,
+          630
+        ],
+        "committed": false
+      },
+      "verified_at": 31.3
+    },
+    {
+      "id": "T006",
+      "goal_id": "documents",
+      "kind": "research",
+      "description": "Сводка по локальным источникам",
+      "source": "vk:mock:42:T006",
+      "release": 23,
+      "deadline": 98,
+      "duration": 11,
+      "budget": 9.39,
+      "confidence": 0.92,
+      "dependencies": [],
+      "input": {
+        "documents": [
+          {
+            "id": "local:5:a",
+            "text": "Прототип готов; требуется тест задержки."
+          },
+          {
+            "id": "local:5:b",
+            "text": "Согласовать критерии приёмки."
+          }
+        ]
+      },
+      "status": "awaiting_review",
+      "confirmed_at": 26,
+      "priority": 2,
+      "dispatch_at": 26.1,
+      "assignment": {
+        "agent": "researcher",
+        "start": 26.2,
+        "end": 33.35,
+        "duration": 7.15,
+        "cost": 5.005,
+        "confidence": 0.98
+      },
+      "assigned_at": 26.3,
+      "result": {
+        "summary": "Прототип готов; требуется тест задержки. Согласовать критерии приёмки.",
+        "sources": [
+          "local:5:a",
+          "local:5:b"
+        ]
+      },
+      "verified_at": 33.45
+    },
+    {
+      "id": "T007",
+      "goal_id": "study",
+      "kind": "draft",
+      "description": "Черновик письма",
+      "source": "telegram:mock:42:T007",
+      "release": 26,
+      "deadline": 134,
+      "duration": 19,
+      "budget": 14.63,
+      "confidence": 0.92,
+      "dependencies": [],
+      "input": {
+        "recipient": "Команда проекта (mock)",
+        "topic": "Статус работы 6",
+        "facts": [
+          "Прототип проверен",
+          "Нужна обратная связь"
+        ]
+      },
+      "status": "awaiting_review",
+      "confirmed_at": 27,
+      "priority": 3,
+      "dispatch_at": 27.1,
+      "assignment": {
+        "agent": "documenter",
+        "start": 27.2,
+        "end": 39.55,
+        "duration": 12.35,
+        "cost": 5.5575,
+        "confidence": 0.98
+      },
+      "assigned_at": 27.3,
+      "result": {
+        "recipient": "Команда проекта (mock)",
+        "draft": "Статус работы 6\nПрототип проверен\nНужна обратная связь",
+        "sent": false
+      },
+      "verified_at": 39.65
+    },
+    {
+      "id": "T008",
+      "goal_id": "documents",
+      "kind": "audit",
+      "description": "Проверка списка поручений",
+      "source": "telegram:mock:42:T008",
+      "release": 28,
+      "deadline": 119,
+      "duration": 15,
+      "budget": 12.31,
+      "confidence": 0.92,
+      "dependencies": [],
+      "input": {
+        "items": [
+          {
+            "id": "A",
+            "done": true
+          },
+          {
+            "id": "B",
+            "done": false
+          },
+          {
+            "id": "C",
+            "done": false
+          }
+        ]
+      },
+      "status": "awaiting_review",
+      "confirmed_at": 30,
+      "priority": 2,
+      "dispatch_at": 30.1,
+      "assignment": {
+        "agent": "analyst",
+        "start": 30.2,
+        "end": 39.95,
+        "duration": 9.75,
+        "cost": 5.3625,
+        "confidence": 0.99
+      },
+      "assigned_at": 30.3,
+      "result": {
+        "open_ids": [
+          "B",
+          "C"
+        ],
+        "count": 2
+      },
+      "verified_at": 40.05
+    },
+    {
+      "id": "T009",
+      "goal_id": "avatar",
+      "kind": "calendar",
+      "description": "Подбор свободного окна",
+      "source": "telegram:mock:42:T009",
+      "release": 35,
+      "deadline": 117,
+      "duration": 15,
+      "budget": 12.46,
+      "confidence": 0.92,
+      "dependencies": [],
+      "input": {
+        "window": [
+          540,
+          720
+        ],
+        "busy": [
+          [
+            560,
+            600
+          ],
+          [
+            640,
+            660
+          ]
+        ],
+        "duration": 30
+      },
+      "status": "awaiting_review",
+      "confirmed_at": 36,
+      "priority": 3,
+      "dispatch_at": 36.1,
+      "assignment": {
+        "agent": "organizer",
+        "start": 36.2,
+        "end": 45.2,
+        "duration": 9.0,
+        "cost": 3.6,
+        "confidence": 0.98
+      },
+      "assigned_at": 36.3,
+      "result": {
+        "slot": [
+          600,
+          630
+        ],
+        "committed": false
+      },
+      "verified_at": 45.3
+    },
+    {
+      "id": "T010",
+      "goal_id": "study",
+      "kind": "draft",
+      "description": "Черновик письма",
+      "source": "manual:mock:42:T010",
+      "release": 50,
+      "deadline": 142,
+      "duration": 14,
+      "budget": 11.59,
+      "confidence": 0.92,
+      "dependencies": [
+        "T007"
+      ],
+      "input": {
+        "recipient": "Команда проекта (mock)",
+        "topic": "Статус работы 9",
+        "facts": [
+          "Прототип проверен",
+          "Нужна обратная связь"
+        ]
+      },
+      "status": "awaiting_review",
+      "confirmed_at": 50,
+      "priority": 3,
+      "dispatch_at": 50.1,
+      "assignment": {
+        "agent": "documenter",
+        "start": 50.2,
+        "end": 59.3,
+        "duration": 9.1,
+        "cost": 4.095,
+        "confidence": 0.98
+      },
+      "assigned_at": 50.3,
+      "result": {
+        "recipient": "Команда проекта (mock)",
+        "draft": "Статус работы 9\nПрототип проверен\nНужна обратная связь",
+        "sent": false
+      },
+      "verified_at": 59.4
+    },
+    {
+      "id": "T011",
+      "goal_id": "documents",
+      "kind": "budget",
+      "description": "Проверка сметы",
+      "source": "telegram:mock:42:T011",
+      "release": 55,
+      "deadline": 133,
+      "duration": 16,
+      "budget": 15.76,
+      "confidence": 0.92,
+      "dependencies": [],
+      "input": {
+        "items": [
+          {
+            "name": "Материалы",
+            "qty": 3,
+            "price": 130
+          },
+          {
+            "name": "Печать",
+            "qty": 5,
+            "price": 20
+          }
+        ]
+      },
+      "status": "awaiting_review",
+      "confirmed_at": 58,
+      "priority": 2,
+      "dispatch_at": 58.1,
+      "assignment": {
+        "agent": "analyst",
+        "start": 58.2,
+        "end": 68.6,
+        "duration": 10.4,
+        "cost": 5.72,
+        "confidence": 0.99
+      },
+      "assigned_at": 58.3,
+      "result": {
+        "total": 490,
+        "currency": "RUB",
+        "paid": false
+      },
+      "verified_at": 68.7
+    },
+    {
+      "id": "T012",
+      "goal_id": "volunteer",
+      "kind": "audit",
+      "description": "Проверка списка поручений",
+      "source": "vk:mock:42:T012",
+      "release": 56,
+      "deadline": 137,
+      "duration": 20,
+      "budget": 21.98,
+      "confidence": 0.92,
+      "dependencies": [],
+      "input": {
+        "items": [
+          {
+            "id": "A",
+            "done": true
+          },
+          {
+            "id": "B",
+            "done": false
+          },
+          {
+            "id": "C",
+            "done": false
+          }
+        ]
+      },
+      "status": "awaiting_review",
+      "confirmed_at": 58,
+      "priority": 1,
+      "dispatch_at": 58.3,
+      "assignment": {
+        "agent": "organizer",
+        "start": 58.4,
+        "end": 75.4,
+        "duration": 17.0,
+        "cost": 7.65,
+        "confidence": 0.97
+      },
+      "assigned_at": 58.5,
+      "result": {
+        "open_ids": [
+          "B",
+          "C"
+        ],
+        "count": 2
+      },
+      "verified_at": 75.5
+    },
+    {
+      "id": "T013",
+      "goal_id": "volunteer",
+      "kind": "audit",
+      "description": "Проверка списка поручений",
+      "source": "telegram:mock:42:T013",
+      "release": 57,
+      "deadline": 121,
+      "duration": 10,
+      "budget": 7.19,
+      "confidence": 0.92,
+      "dependencies": [],
+      "input": {
+        "items": [
+          {
+            "id": "A",
+            "done": true
+          },
+          {
+            "id": "B",
+            "done": false
+          },
+          {
+            "id": "C",
+            "done": true
+          }
+        ]
+      },
+      "status": "awaiting_review",
+      "confirmed_at": 59,
+      "priority": 1,
+      "dispatch_at": 59.1,
+      "assignment": {
+        "agent": "generalist",
+        "start": 59.2,
+        "end": 70.7,
+        "duration": 11.5,
+        "cost": 3.45,
+        "confidence": 0.9
+      },
+      "assigned_at": 59.3,
+      "result": {
+        "open_ids": [
+          "B"
+        ],
+        "count": 1
+      },
+      "verified_at": 70.8
+    },
+    {
+      "id": "T014",
+      "goal_id": "avatar",
+      "kind": "budget",
+      "description": "Проверка сметы",
+      "source": "vk:mock:42:T014",
+      "release": 59,
+      "deadline": 164,
+      "duration": 20,
+      "budget": 21.97,
+      "confidence": 0.92,
+      "dependencies": [],
+      "input": {
+        "items": [
+          {
+            "name": "Материалы",
+            "qty": 3,
+            "price": 133
+          },
+          {
+            "name": "Печать",
+            "qty": 5,
+            "price": 20
+          }
+        ]
+      },
+      "status": "awaiting_review",
+      "confirmed_at": 62,
+      "priority": 3,
+      "dispatch_at": 62.1,
+      "assignment": {
+        "agent": "analyst",
+        "start": 68.6,
+        "end": 81.6,
+        "duration": 13.0,
+        "cost": 7.15,
+        "confidence": 0.99
+      },
+      "assigned_at": 62.3,
+      "result": {
+        "total": 499,
+        "currency": "RUB",
+        "paid": false
+      },
+      "verified_at": 81.7
+    },
+    {
+      "id": "T015",
+      "goal_id": "avatar",
+      "kind": "audit",
+      "description": "Проверка списка поручений",
+      "source": "manual:mock:42:T015",
+      "release": 62,
+      "deadline": 154,
+      "duration": 11,
+      "budget": 10.87,
+      "confidence": 0.92,
+      "dependencies": [],
+      "input": {
+        "items": [
+          {
+            "id": "A",
+            "done": true
+          },
+          {
+            "id": "B",
+            "done": false
+          },
+          {
+            "id": "C",
+            "done": true
+          }
+        ]
+      },
+      "status": "awaiting_review",
+      "confirmed_at": 62,
+      "priority": 3,
+      "dispatch_at": 62.3,
+      "assignment": {
+        "agent": "generalist",
+        "start": 70.7,
+        "end": 83.35,
+        "duration": 12.65,
+        "cost": 3.795,
+        "confidence": 0.9
+      },
+      "assigned_at": 62.5,
+      "result": {
+        "open_ids": [
+          "B"
+        ],
+        "count": 1
+      },
+      "verified_at": 83.45
+    },
+    {
+      "id": "T016",
+      "goal_id": "avatar",
+      "kind": "calendar",
+      "description": "Подбор свободного окна",
+      "source": "vk:mock:42:T016",
+      "release": 70,
+      "deadline": 144,
+      "duration": 17,
+      "budget": 14.52,
+      "confidence": 0.92,
+      "dependencies": [],
+      "input": {
+        "window": [
+          540,
+          720
+        ],
+        "busy": [
+          [
+            560,
+            600
+          ],
+          [
+            640,
+            660
+          ]
+        ],
+        "duration": 30
+      },
+      "status": "awaiting_review",
+      "confirmed_at": 73,
+      "priority": 3,
+      "dispatch_at": 73.1,
+      "assignment": {
+        "agent": "organizer",
+        "start": 75.4,
+        "end": 85.6,
+        "duration": 10.2,
+        "cost": 4.08,
+        "confidence": 0.98
+      },
+      "assigned_at": 73.3,
+      "result": {
+        "slot": [
+          600,
+          630
+        ],
+        "committed": false
+      },
+      "verified_at": 85.7
+    },
+    {
+      "id": "T018",
+      "goal_id": "study",
+      "kind": "draft",
+      "description": "Черновик письма",
+      "source": "manual:mock:42:T018",
+      "release": 108,
+      "deadline": 201,
+      "duration": 13,
+      "budget": 13.82,
+      "confidence": 0.92,
+      "dependencies": [],
+      "input": {
+        "recipient": "Команда проекта (mock)",
+        "topic": "Статус работы 17",
+        "facts": [
+          "Прототип проверен",
+          "Нужна обратная связь"
+        ]
+      },
+      "status": "awaiting_review",
+      "confirmed_at": 108,
+      "priority": 3,
+      "dispatch_at": 108.1,
+      "assignment": {
+        "agent": "documenter",
+        "start": 108.2,
+        "end": 116.65,
+        "duration": 8.45,
+        "cost": 3.8025,
+        "confidence": 0.98
+      },
+      "assigned_at": 108.3,
+      "result": {
+        "recipient": "Команда проекта (mock)",
+        "draft": "Статус работы 17\nПрототип проверен\nНужна обратная связь",
+        "sent": false
+      },
+      "verified_at": 116.75
+    },
+    {
+      "id": "T017",
+      "goal_id": "documents",
+      "kind": "audit",
+      "description": "Проверка списка поручений",
+      "source": "telegram:mock:42:T017",
+      "release": 107,
+      "deadline": 218,
+      "duration": 24,
+      "budget": 18.82,
+      "confidence": 0.92,
+      "dependencies": [],
+      "input": {
+        "items": [
+          {
+            "id": "A",
+            "done": true
+          },
+          {
+            "id": "B",
+            "done": false
+          },
+          {
+            "id": "C",
+            "done": true
+          }
+        ]
+      },
+      "status": "awaiting_review",
+      "confirmed_at": 109,
+      "priority": 2,
+      "dispatch_at": 109.1,
+      "assignment": {
+        "agent": "analyst",
+        "start": 109.2,
+        "end": 124.8,
+        "duration": 15.6,
+        "cost": 8.58,
+        "confidence": 0.99
+      },
+      "assigned_at": 109.3,
+      "result": {
+        "open_ids": [
+          "B"
+        ],
+        "count": 1
+      },
+      "verified_at": 124.9
+    },
+    {
+      "id": "T019",
+      "goal_id": "study",
+      "kind": "audit",
+      "description": "Проверка списка поручений",
+      "source": "telegram:mock:42:T019",
+      "release": 114,
+      "deadline": 191,
+      "duration": 23,
+      "budget": 24.57,
+      "confidence": 0.92,
+      "dependencies": [
+        "T016"
+      ],
+      "input": {
+        "items": [
+          {
+            "id": "A",
+            "done": true
+          },
+          {
+            "id": "B",
+            "done": false
+          },
+          {
+            "id": "C",
+            "done": true
+          }
+        ]
+      },
+      "status": "awaiting_review",
+      "confirmed_at": 117,
+      "priority": 3,
+      "dispatch_at": 117.1,
+      "assignment": {
+        "agent": "organizer",
+        "start": 117.2,
+        "end": 136.75,
+        "duration": 19.55,
+        "cost": 8.7975,
+        "confidence": 0.97
+      },
+      "assigned_at": 117.3,
+      "result": {
+        "open_ids": [
+          "B"
+        ],
+        "count": 1
+      },
+      "verified_at": 136.85
+    },
+    {
+      "id": "T020",
+      "goal_id": "avatar",
+      "kind": "draft",
+      "description": "Черновик письма",
+      "source": "manual:mock:42:T020",
+      "release": 129,
+      "deadline": 196,
+      "duration": 15,
+      "budget": 10.33,
+      "confidence": 0.92,
+      "dependencies": [],
+      "input": {
+        "recipient": "Команда проекта (mock)",
+        "topic": "Статус работы 19",
+        "facts": [
+          "Прототип проверен",
+          "Нужна обратная связь"
+        ]
+      },
+      "status": "awaiting_review",
+      "confirmed_at": 129,
+      "priority": 3,
+      "dispatch_at": 129.1,
+      "assignment": {
+        "agent": "documenter",
+        "start": 129.2,
+        "end": 138.95,
+        "duration": 9.75,
+        "cost": 4.3875,
+        "confidence": 0.98
+      },
+      "assigned_at": 129.3,
+      "result": {
+        "recipient": "Команда проекта (mock)",
+        "draft": "Статус работы 19\nПрототип проверен\nНужна обратная связь",
+        "sent": false
+      },
+      "verified_at": 139.05
+    },
+    {
+      "id": "T022",
+      "goal_id": "volunteer",
+      "kind": "calendar",
+      "description": "Подбор свободного окна",
+      "source": "manual:mock:42:T022",
+      "release": 139,
+      "deadline": 248,
+      "duration": 14,
+      "budget": 13.7,
+      "confidence": 0.92,
+      "dependencies": [],
+      "input": {
+        "window": [
+          540,
+          720
+        ],
+        "busy": [
+          [
+            560,
+            600
+          ],
+          [
+            640,
+            660
+          ]
+        ],
+        "duration": 30
+      },
+      "status": "awaiting_review",
+      "confirmed_at": 139,
+      "priority": 1,
+      "dispatch_at": 139.1,
+      "assignment": {
+        "agent": "organizer",
+        "start": 139.2,
+        "end": 147.6,
+        "duration": 8.4,
+        "cost": 3.36,
+        "confidence": 0.98
+      },
+      "assigned_at": 139.3,
+      "result": {
+        "slot": [
+          600,
+          630
+        ],
+        "committed": false
+      },
+      "verified_at": 147.7
+    },
+    {
+      "id": "T021",
+      "goal_id": "avatar",
+      "kind": "budget",
+      "description": "Проверка сметы",
+      "source": "telegram:mock:42:T021",
+      "release": 139,
+      "deadline": 240,
+      "duration": 12,
+      "budget": 10.37,
+      "confidence": 0.92,
+      "dependencies": [],
+      "input": {
+        "items": [
+          {
+            "name": "Материалы",
+            "qty": 3,
+            "price": 140
+          },
+          {
+            "name": "Печать",
+            "qty": 5,
+            "price": 20
+          }
+        ]
+      },
+      "status": "awaiting_review",
+      "confirmed_at": 141,
+      "priority": 3,
+      "dispatch_at": 141.1,
+      "assignment": {
+        "agent": "analyst",
+        "start": 141.2,
+        "end": 149.0,
+        "duration": 7.8,
+        "cost": 4.29,
+        "confidence": 0.99
+      },
+      "assigned_at": 141.3,
+      "result": {
+        "total": 520,
+        "currency": "RUB",
+        "paid": false
+      },
+      "verified_at": 149.1
+    },
+    {
+      "id": "T023",
+      "goal_id": "study",
+      "kind": "draft",
+      "description": "Черновик письма",
+      "source": "manual:mock:42:T023",
+      "release": 143,
+      "deadline": 251,
+      "duration": 20,
+      "budget": 16.36,
+      "confidence": 0.92,
+      "dependencies": [],
+      "input": {
+        "recipient": "Команда проекта (mock)",
+        "topic": "Статус работы 22",
+        "facts": [
+          "Прототип проверен",
+          "Нужна обратная связь"
+        ]
+      },
+      "status": "awaiting_review",
+      "confirmed_at": 143,
+      "priority": 3,
+      "dispatch_at": 143.1,
+      "assignment": {
+        "agent": "documenter",
+        "start": 143.2,
+        "end": 156.2,
+        "duration": 13.0,
+        "cost": 5.85,
+        "confidence": 0.98
+      },
+      "assigned_at": 143.3,
+      "result": {
+        "recipient": "Команда проекта (mock)",
+        "draft": "Статус работы 22\nПрототип проверен\nНужна обратная связь",
+        "sent": false
+      },
+      "verified_at": 156.3
+    },
+    {
+      "id": "T024",
+      "goal_id": "volunteer",
+      "kind": "audit",
+      "description": "Проверка списка поручений",
+      "source": "telegram:mock:42:T024",
+      "release": 150,
+      "deadline": 222,
+      "duration": 11,
+      "budget": 7.47,
+      "confidence": 0.92,
+      "dependencies": [],
+      "input": {
+        "items": [
+          {
+            "id": "A",
+            "done": true
+          },
+          {
+            "id": "B",
+            "done": false
+          },
+          {
+            "id": "C",
+            "done": false
+          }
+        ]
+      },
+      "status": "awaiting_review",
+      "confirmed_at": 151,
+      "priority": 1,
+      "dispatch_at": 151.1,
+      "assignment": {
+        "agent": "analyst",
+        "start": 151.2,
+        "end": 158.35,
+        "duration": 7.15,
+        "cost": 3.9325,
+        "confidence": 0.99
+      },
+      "assigned_at": 151.3,
+      "result": {
+        "open_ids": [
+          "B",
+          "C"
+        ],
+        "count": 2
+      },
+      "verified_at": 158.45
+    },
+    {
+      "id": "T025",
+      "goal_id": "documents",
+      "kind": "audit",
+      "description": "Проверка списка поручений",
+      "source": "telegram:mock:42:T025",
+      "release": 151,
+      "deadline": 217,
+      "duration": 15,
+      "budget": 14.53,
+      "confidence": 0.92,
+      "dependencies": [],
+      "input": {
+        "items": [
+          {
+            "id": "A",
+            "done": true
+          },
+          {
+            "id": "B",
+            "done": false
+          },
+          {
+            "id": "C",
+            "done": true
+          }
+        ]
+      },
+      "status": "awaiting_review",
+      "confirmed_at": 152,
+      "priority": 2,
+      "dispatch_at": 152.1,
+      "assignment": {
+        "agent": "organizer",
+        "start": 152.2,
+        "end": 164.95,
+        "duration": 12.75,
+        "cost": 5.7375,
+        "confidence": 0.97
+      },
+      "assigned_at": 152.3,
+      "result": {
+        "open_ids": [
+          "B"
+        ],
+        "count": 1
+      },
+      "verified_at": 165.05
+    },
+    {
+      "id": "T026",
+      "goal_id": "avatar",
+      "kind": "draft",
+      "description": "Черновик письма",
+      "source": "vk:mock:42:T026",
+      "release": 154,
+      "deadline": 214,
+      "duration": 9,
+      "budget": 7.93,
+      "confidence": 0.92,
+      "dependencies": [],
+      "input": {
+        "recipient": "Команда проекта (mock)",
+        "topic": "Статус работы 25",
+        "facts": [
+          "Прототип проверен",
+          "Нужна обратная связь"
+        ]
+      },
+      "status": "awaiting_review",
+      "confirmed_at": 157,
+      "priority": 3,
+      "dispatch_at": 157.1,
+      "assignment": {
+        "agent": "documenter",
+        "start": 157.2,
+        "end": 163.05,
+        "duration": 5.85,
+        "cost": 2.6325,
+        "confidence": 0.98
+      },
+      "assigned_at": 157.3,
+      "result": {
+        "recipient": "Команда проекта (mock)",
+        "draft": "Статус работы 25\nПрототип проверен\nНужна обратная связь",
+        "sent": false
+      },
+      "verified_at": 163.15
+    },
+    {
+      "id": "T027",
+      "goal_id": "documents",
+      "kind": "budget",
+      "description": "Проверка сметы",
+      "source": "manual:mock:42:T027",
+      "release": 163,
+      "deadline": 258,
+      "duration": 12,
+      "budget": 10.91,
+      "confidence": 0.92,
+      "dependencies": [],
+      "input": {
+        "items": [
+          {
+            "name": "Материалы",
+            "qty": 3,
+            "price": 146
+          },
+          {
+            "name": "Печать",
+            "qty": 5,
+            "price": 20
+          }
+        ]
+      },
+      "status": "awaiting_review",
+      "confirmed_at": 163,
+      "priority": 2,
+      "dispatch_at": 163.1,
+      "assignment": {
+        "agent": "analyst",
+        "start": 163.2,
+        "end": 171.0,
+        "duration": 7.8,
+        "cost": 4.29,
+        "confidence": 0.99
+      },
+      "assigned_at": 163.3,
+      "result": {
+        "total": 538,
+        "currency": "RUB",
+        "paid": false
+      },
+      "verified_at": 171.1
+    },
+    {
+      "id": "T028",
+      "goal_id": "volunteer",
+      "kind": "draft",
+      "description": "Черновик письма",
+      "source": "telegram:mock:42:T028",
+      "release": 166,
+      "deadline": 240,
+      "duration": 21,
+      "budget": 14.57,
+      "confidence": 0.92,
+      "dependencies": [
+        "T025"
+      ],
+      "input": {
+        "recipient": "Команда проекта (mock)",
+        "topic": "Статус работы 27",
+        "facts": [
+          "Прототип проверен",
+          "Нужна обратная связь"
+        ]
+      },
+      "status": "awaiting_review",
+      "confirmed_at": 170,
+      "priority": 1,
+      "dispatch_at": 170.1,
+      "assignment": {
+        "agent": "documenter",
+        "start": 170.2,
+        "end": 183.85,
+        "duration": 13.65,
+        "cost": 6.1425,
+        "confidence": 0.98
+      },
+      "assigned_at": 170.3,
+      "result": {
+        "recipient": "Команда проекта (mock)",
+        "draft": "Статус работы 27\nПрототип проверен\nНужна обратная связь",
+        "sent": false
+      },
+      "verified_at": 183.95
+    },
+    {
+      "id": "T029",
+      "goal_id": "volunteer",
+      "kind": "calendar",
+      "description": "Подбор свободного окна",
+      "source": "vk:mock:42:T029",
+      "release": 173,
+      "deadline": 287,
+      "duration": 21,
+      "budget": 14.16,
+      "confidence": 0.92,
+      "dependencies": [],
+      "input": {
+        "window": [
+          540,
+          720
+        ],
+        "busy": [
+          [
+            560,
+            600
+          ],
+          [
+            640,
+            660
+          ]
+        ],
+        "duration": 30
+      },
+      "status": "awaiting_review",
+      "confirmed_at": 174,
+      "priority": 1,
+      "dispatch_at": 174.1,
+      "assignment": {
+        "agent": "organizer",
+        "start": 174.2,
+        "end": 186.8,
+        "duration": 12.6,
+        "cost": 5.04,
+        "confidence": 0.98
+      },
+      "assigned_at": 174.3,
+      "result": {
+        "slot": [
+          600,
+          630
+        ],
+        "committed": false
+      },
+      "verified_at": 186.9
+    },
+    {
+      "id": "T030",
+      "goal_id": "volunteer",
+      "kind": "research",
+      "description": "Сводка по локальным источникам",
+      "source": "telegram:mock:42:T030",
+      "release": 179,
+      "deadline": 259,
+      "duration": 18,
+      "budget": 13.25,
+      "confidence": 0.92,
+      "dependencies": [],
+      "input": {
+        "documents": [
+          {
+            "id": "local:29:a",
+            "text": "Прототип готов; требуется тест задержки."
+          },
+          {
+            "id": "local:29:b",
+            "text": "Согласовать критерии приёмки."
+          }
+        ]
+      },
+      "status": "awaiting_review",
+      "confirmed_at": 183,
+      "priority": 1,
+      "dispatch_at": 183.1,
+      "assignment": {
+        "agent": "researcher",
+        "start": 183.2,
+        "end": 194.9,
+        "duration": 11.7,
+        "cost": 8.19,
+        "confidence": 0.98
+      },
+      "assigned_at": 183.3,
+      "result": {
+        "summary": "Прототип готов; требуется тест задержки. Согласовать критерии приёмки.",
+        "sources": [
+          "local:29:a",
+          "local:29:b"
+        ]
+      },
+      "verified_at": 195.0
+    }
+  ],
+  "assignments": [
+    {
+      "agent": "organizer",
+      "start": 6.2,
+      "end": 14.0,
+      "duration": 7.8,
+      "cost": 3.12,
+      "confidence": 0.98,
+      "task_id": "T001",
+      "confirmed_at": 6
+    },
+    {
+      "agent": "organizer",
+      "start": 14.0,
+      "end": 19.4,
+      "duration": 5.4,
+      "cost": 2.16,
+      "confidence": 0.98,
+      "task_id": "T003",
+      "confirmed_at": 7
+    },
+    {
+      "agent": "analyst",
+      "start": 8.2,
+      "end": 19.25,
+      "duration": 11.05,
+      "cost": 6.0775,
+      "confidence": 0.99,
+      "task_id": "T004",
+      "confirmed_at": 8
+    },
+    {
+      "agent": "documenter",
+      "start": 9.2,
+      "end": 20.9,
+      "duration": 11.7,
+      "cost": 5.265,
+      "confidence": 0.98,
+      "task_id": "T002",
+      "confirmed_at": 9
+    },
+    {
+      "agent": "organizer",
+      "start": 25.2,
+      "end": 31.2,
+      "duration": 6.0,
+      "cost": 2.4,
+      "confidence": 0.98,
+      "task_id": "T005",
+      "confirmed_at": 25
+    },
+    {
+      "agent": "researcher",
+      "start": 26.2,
+      "end": 33.35,
+      "duration": 7.15,
+      "cost": 5.005,
+      "confidence": 0.98,
+      "task_id": "T006",
+      "confirmed_at": 26
+    },
+    {
+      "agent": "documenter",
+      "start": 27.2,
+      "end": 39.55,
+      "duration": 12.35,
+      "cost": 5.5575,
+      "confidence": 0.98,
+      "task_id": "T007",
+      "confirmed_at": 27
+    },
+    {
+      "agent": "analyst",
+      "start": 30.2,
+      "end": 39.95,
+      "duration": 9.75,
+      "cost": 5.3625,
+      "confidence": 0.99,
+      "task_id": "T008",
+      "confirmed_at": 30
+    },
+    {
+      "agent": "organizer",
+      "start": 36.2,
+      "end": 45.2,
+      "duration": 9.0,
+      "cost": 3.6,
+      "confidence": 0.98,
+      "task_id": "T009",
+      "confirmed_at": 36
+    },
+    {
+      "agent": "documenter",
+      "start": 50.2,
+      "end": 59.3,
+      "duration": 9.1,
+      "cost": 4.095,
+      "confidence": 0.98,
+      "task_id": "T010",
+      "confirmed_at": 50
+    },
+    {
+      "agent": "analyst",
+      "start": 58.2,
+      "end": 68.6,
+      "duration": 10.4,
+      "cost": 5.72,
+      "confidence": 0.99,
+      "task_id": "T011",
+      "confirmed_at": 58
+    },
+    {
+      "agent": "organizer",
+      "start": 58.4,
+      "end": 75.4,
+      "duration": 17.0,
+      "cost": 7.65,
+      "confidence": 0.97,
+      "task_id": "T012",
+      "confirmed_at": 58
+    },
+    {
+      "agent": "generalist",
+      "start": 59.2,
+      "end": 70.7,
+      "duration": 11.5,
+      "cost": 3.45,
+      "confidence": 0.9,
+      "task_id": "T013",
+      "confirmed_at": 59
+    },
+    {
+      "agent": "analyst",
+      "start": 68.6,
+      "end": 81.6,
+      "duration": 13.0,
+      "cost": 7.15,
+      "confidence": 0.99,
+      "task_id": "T014",
+      "confirmed_at": 62
+    },
+    {
+      "agent": "generalist",
+      "start": 70.7,
+      "end": 83.35,
+      "duration": 12.65,
+      "cost": 3.795,
+      "confidence": 0.9,
+      "task_id": "T015",
+      "confirmed_at": 62
+    },
+    {
+      "agent": "organizer",
+      "start": 75.4,
+      "end": 85.6,
+      "duration": 10.2,
+      "cost": 4.08,
+      "confidence": 0.98,
+      "task_id": "T016",
+      "confirmed_at": 73
+    },
+    {
+      "agent": "documenter",
+      "start": 108.2,
+      "end": 116.65,
+      "duration": 8.45,
+      "cost": 3.8025,
+      "confidence": 0.98,
+      "task_id": "T018",
+      "confirmed_at": 108
+    },
+    {
+      "agent": "analyst",
+      "start": 109.2,
+      "end": 124.8,
+      "duration": 15.6,
+      "cost": 8.58,
+      "confidence": 0.99,
+      "task_id": "T017",
+      "confirmed_at": 109
+    },
+    {
+      "agent": "organizer",
+      "start": 117.2,
+      "end": 136.75,
+      "duration": 19.55,
+      "cost": 8.7975,
+      "confidence": 0.97,
+      "task_id": "T019",
+      "confirmed_at": 117
+    },
+    {
+      "agent": "documenter",
+      "start": 129.2,
+      "end": 138.95,
+      "duration": 9.75,
+      "cost": 4.3875,
+      "confidence": 0.98,
+      "task_id": "T020",
+      "confirmed_at": 129
+    },
+    {
+      "agent": "organizer",
+      "start": 139.2,
+      "end": 147.6,
+      "duration": 8.4,
+      "cost": 3.36,
+      "confidence": 0.98,
+      "task_id": "T022",
+      "confirmed_at": 139
+    },
+    {
+      "agent": "analyst",
+      "start": 141.2,
+      "end": 149.0,
+      "duration": 7.8,
+      "cost": 4.29,
+      "confidence": 0.99,
+      "task_id": "T021",
+      "confirmed_at": 141
+    },
+    {
+      "agent": "documenter",
+      "start": 143.2,
+      "end": 156.2,
+      "duration": 13.0,
+      "cost": 5.85,
+      "confidence": 0.98,
+      "task_id": "T023",
+      "confirmed_at": 143
+    },
+    {
+      "agent": "analyst",
+      "start": 151.2,
+      "end": 158.35,
+      "duration": 7.15,
+      "cost": 3.9325,
+      "confidence": 0.99,
+      "task_id": "T024",
+      "confirmed_at": 151
+    },
+    {
+      "agent": "organizer",
+      "start": 152.2,
+      "end": 164.95,
+      "duration": 12.75,
+      "cost": 5.7375,
+      "confidence": 0.97,
+      "task_id": "T025",
+      "confirmed_at": 152
+    },
+    {
+      "agent": "documenter",
+      "start": 157.2,
+      "end": 163.05,
+      "duration": 5.85,
+      "cost": 2.6325,
+      "confidence": 0.98,
+      "task_id": "T026",
+      "confirmed_at": 157
+    },
+    {
+      "agent": "analyst",
+      "start": 163.2,
+      "end": 171.0,
+      "duration": 7.8,
+      "cost": 4.29,
+      "confidence": 0.99,
+      "task_id": "T027",
+      "confirmed_at": 163
+    },
+    {
+      "agent": "documenter",
+      "start": 170.2,
+      "end": 183.85,
+      "duration": 13.65,
+      "cost": 6.1425,
+      "confidence": 0.98,
+      "task_id": "T028",
+      "confirmed_at": 170
+    },
+    {
+      "agent": "organizer",
+      "start": 174.2,
+      "end": 186.8,
+      "duration": 12.6,
+      "cost": 5.04,
+      "confidence": 0.98,
+      "task_id": "T029",
+      "confirmed_at": 174
+    },
+    {
+      "agent": "researcher",
+      "start": 183.2,
+      "end": 194.9,
+      "duration": 11.7,
+      "cost": 8.19,
+      "confidence": 0.98,
+      "task_id": "T030",
+      "confirmed_at": 183
+    }
+  ],
+  "trace": [
+    {
+      "seq": 1,
+      "time": 2,
+      "type": "external_event",
+      "trace_id": "UNTRUSTED",
+      "event_id": 1,
+      "event_type": "MESSAGE"
+    },
+    {
+      "seq": 2,
+      "time": 2,
+      "type": "policy_block",
+      "trace_id": "UNTRUSTED",
+      "reason": "unstructured external text; no authorized task"
+    },
+    {
+      "seq": 3,
+      "time": 6,
+      "type": "external_event",
+      "trace_id": "T001",
+      "event_id": 2,
+      "event_type": "TASK_CONFIRMED"
+    },
+    {
+      "seq": 4,
+      "time": 6,
+      "type": "confirmed",
+      "trace_id": "T001",
+      "source": "manual:mock:42:T001"
+    },
+    {
+      "seq": 5,
+      "time": 6,
+      "type": "message",
+      "trace_id": "T001",
+      "message_id": "M000001",
+      "conversation_id": "T001",
+      "sender": "goal:avatar",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T001"
+      ],
+      "payload": {
+        "priority": 3,
+        "deadline": 93,
+        "reason": "Продвижение подтверждённой цели: Подготовить прототип цифрового аватара"
+      },
+      "at": 6,
+      "deliver_at": 6.1,
+      "bytes": 374
+    },
+    {
+      "seq": 6,
+      "time": 6,
+      "type": "external_event",
+      "trace_id": "T002",
+      "event_id": 3,
+      "event_type": "MESSAGE"
+    },
+    {
+      "seq": 7,
+      "time": 6,
+      "type": "candidate",
+      "trace_id": "T002",
+      "source": "telegram:mock:42:T002",
+      "confidence": 0.92
+    },
+    {
+      "seq": 8,
+      "time": 6.1,
+      "type": "message",
+      "trace_id": "T001",
+      "message_id": "M000002",
+      "conversation_id": "T001",
+      "sender": "planning_agent",
+      "recipient": "organizer",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T001"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "organizer",
+          "start": 6.2,
+          "end": 14.0,
+          "duration": 7.8,
+          "cost": 3.12,
+          "confidence": 0.98
+        }
+      },
+      "at": 6.1,
+      "deliver_at": 6.2,
+      "bytes": 301
+    },
+    {
+      "seq": 9,
+      "time": 6.2,
+      "type": "message",
+      "trace_id": "T001",
+      "message_id": "M000003",
+      "conversation_id": "T001",
+      "sender": "organizer",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T001"
+      ],
+      "payload": {
+        "agent": "organizer",
+        "start": 6.2,
+        "end": 14.0,
+        "duration": 7.8,
+        "cost": 3.12,
+        "confidence": 0.98
+      },
+      "at": 6.2,
+      "deliver_at": 6.3,
+      "bytes": 286
+    },
+    {
+      "seq": 10,
+      "time": 6.2,
+      "type": "reservation",
+      "trace_id": "T001",
+      "agent": "organizer",
+      "start": 6.2,
+      "end": 14.0,
+      "duration": 7.8,
+      "cost": 3.12,
+      "confidence": 0.98
+    },
+    {
+      "seq": 11,
+      "time": 6.2,
+      "type": "start",
+      "trace_id": "T001",
+      "agent": "organizer"
+    },
+    {
+      "seq": 12,
+      "time": 7,
+      "type": "external_event",
+      "trace_id": "T003",
+      "event_id": 4,
+      "event_type": "TASK_CONFIRMED"
+    },
+    {
+      "seq": 13,
+      "time": 7,
+      "type": "confirmed",
+      "trace_id": "T003",
+      "source": "manual:mock:42:T003"
+    },
+    {
+      "seq": 14,
+      "time": 7,
+      "type": "message",
+      "trace_id": "T003",
+      "message_id": "M000004",
+      "conversation_id": "T003",
+      "sender": "goal:study",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T003"
+      ],
+      "payload": {
+        "priority": 3,
+        "deadline": 92,
+        "reason": "Продвижение подтверждённой цели: Закрыть лабораторные работы"
+      },
+      "at": 7,
+      "deliver_at": 7.1,
+      "bytes": 352
+    },
+    {
+      "seq": 15,
+      "time": 7.1,
+      "type": "message",
+      "trace_id": "T003",
+      "message_id": "M000005",
+      "conversation_id": "T003",
+      "sender": "planning_agent",
+      "recipient": "organizer",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T003"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "organizer",
+          "start": 14.0,
+          "end": 19.4,
+          "duration": 5.4,
+          "cost": 2.16,
+          "confidence": 0.98
+        }
+      },
+      "at": 7.1,
+      "deliver_at": 7.2,
+      "bytes": 302
+    },
+    {
+      "seq": 16,
+      "time": 7.2,
+      "type": "message",
+      "trace_id": "T003",
+      "message_id": "M000006",
+      "conversation_id": "T003",
+      "sender": "organizer",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T003"
+      ],
+      "payload": {
+        "agent": "organizer",
+        "start": 14.0,
+        "end": 19.4,
+        "duration": 5.4,
+        "cost": 2.16,
+        "confidence": 0.98
+      },
+      "at": 7.2,
+      "deliver_at": 7.3,
+      "bytes": 287
+    },
+    {
+      "seq": 17,
+      "time": 7.2,
+      "type": "reservation",
+      "trace_id": "T003",
+      "agent": "organizer",
+      "start": 14.0,
+      "end": 19.4,
+      "duration": 5.4,
+      "cost": 2.16,
+      "confidence": 0.98
+    },
+    {
+      "seq": 18,
+      "time": 8,
+      "type": "external_event",
+      "trace_id": "T004",
+      "event_id": 5,
+      "event_type": "TASK_CONFIRMED"
+    },
+    {
+      "seq": 19,
+      "time": 8,
+      "type": "confirmed",
+      "trace_id": "T004",
+      "source": "manual:mock:42:T004"
+    },
+    {
+      "seq": 20,
+      "time": 8,
+      "type": "message",
+      "trace_id": "T004",
+      "message_id": "M000007",
+      "conversation_id": "T004",
+      "sender": "goal:avatar",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T004"
+      ],
+      "payload": {
+        "priority": 3,
+        "deadline": 111,
+        "reason": "Продвижение подтверждённой цели: Подготовить прототип цифрового аватара"
+      },
+      "at": 8,
+      "deliver_at": 8.1,
+      "bytes": 375
+    },
+    {
+      "seq": 21,
+      "time": 8.1,
+      "type": "message",
+      "trace_id": "T004",
+      "message_id": "M000008",
+      "conversation_id": "T004",
+      "sender": "planning_agent",
+      "recipient": "analyst",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T004"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "analyst",
+          "start": 8.2,
+          "end": 19.25,
+          "duration": 11.05,
+          "cost": 6.0775,
+          "confidence": 0.99
+        }
+      },
+      "at": 8.1,
+      "deliver_at": 8.2,
+      "bytes": 302
+    },
+    {
+      "seq": 22,
+      "time": 8.2,
+      "type": "message",
+      "trace_id": "T004",
+      "message_id": "M000009",
+      "conversation_id": "T004",
+      "sender": "analyst",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T004"
+      ],
+      "payload": {
+        "agent": "analyst",
+        "start": 8.2,
+        "end": 19.25,
+        "duration": 11.05,
+        "cost": 6.0775,
+        "confidence": 0.99
+      },
+      "at": 8.2,
+      "deliver_at": 8.3,
+      "bytes": 287
+    },
+    {
+      "seq": 23,
+      "time": 8.2,
+      "type": "reservation",
+      "trace_id": "T004",
+      "agent": "analyst",
+      "start": 8.2,
+      "end": 19.25,
+      "duration": 11.05,
+      "cost": 6.0775,
+      "confidence": 0.99
+    },
+    {
+      "seq": 24,
+      "time": 8.2,
+      "type": "start",
+      "trace_id": "T004",
+      "agent": "analyst"
+    },
+    {
+      "seq": 25,
+      "time": 9,
+      "type": "external_event",
+      "trace_id": "T002",
+      "event_id": 6,
+      "event_type": "CONFIRM"
+    },
+    {
+      "seq": 26,
+      "time": 9,
+      "type": "confirmed",
+      "trace_id": "T002",
+      "source": "telegram:mock:42:T002"
+    },
+    {
+      "seq": 27,
+      "time": 9,
+      "type": "message",
+      "trace_id": "T002",
+      "message_id": "M000010",
+      "conversation_id": "T002",
+      "sender": "goal:documents",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T002"
+      ],
+      "payload": {
+        "priority": 2,
+        "deadline": 76,
+        "reason": "Продвижение подтверждённой цели: Подготовить Document Intelligence"
+      },
+      "at": 9,
+      "deliver_at": 9.1,
+      "bytes": 348
+    },
+    {
+      "seq": 28,
+      "time": 9.1,
+      "type": "message",
+      "trace_id": "T002",
+      "message_id": "M000011",
+      "conversation_id": "T002",
+      "sender": "planning_agent",
+      "recipient": "documenter",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T002"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "documenter",
+          "start": 9.2,
+          "end": 20.9,
+          "duration": 11.7,
+          "cost": 5.265,
+          "confidence": 0.98
+        }
+      },
+      "at": 9.1,
+      "deliver_at": 9.2,
+      "bytes": 305
+    },
+    {
+      "seq": 29,
+      "time": 9.2,
+      "type": "message",
+      "trace_id": "T002",
+      "message_id": "M000012",
+      "conversation_id": "T002",
+      "sender": "documenter",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T002"
+      ],
+      "payload": {
+        "agent": "documenter",
+        "start": 9.2,
+        "end": 20.9,
+        "duration": 11.7,
+        "cost": 5.265,
+        "confidence": 0.98
+      },
+      "at": 9.2,
+      "deliver_at": 9.3,
+      "bytes": 290
+    },
+    {
+      "seq": 30,
+      "time": 9.2,
+      "type": "reservation",
+      "trace_id": "T002",
+      "agent": "documenter",
+      "start": 9.2,
+      "end": 20.9,
+      "duration": 11.7,
+      "cost": 5.265,
+      "confidence": 0.98
+    },
+    {
+      "seq": 31,
+      "time": 9.2,
+      "type": "start",
+      "trace_id": "T002",
+      "agent": "documenter"
+    },
+    {
+      "seq": 32,
+      "time": 14.0,
+      "type": "message",
+      "trace_id": "T001",
+      "message_id": "M000013",
+      "conversation_id": "T001",
+      "sender": "organizer",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T001"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "slot": [
+            600,
+            630
+          ],
+          "committed": false
+        }
+      },
+      "at": 14.0,
+      "deliver_at": 14.1,
+      "bytes": 271
+    },
+    {
+      "seq": 33,
+      "time": 14.0,
+      "type": "start",
+      "trace_id": "T003",
+      "agent": "organizer"
+    },
+    {
+      "seq": 34,
+      "time": 14.1,
+      "type": "verified",
+      "trace_id": "T001",
+      "result": {
+        "slot": [
+          600,
+          630
+        ],
+        "committed": false
+      }
+    },
+    {
+      "seq": 35,
+      "time": 19.25,
+      "type": "message",
+      "trace_id": "T004",
+      "message_id": "M000014",
+      "conversation_id": "T004",
+      "sender": "analyst",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T004"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "total": 469,
+          "currency": "RUB",
+          "paid": false
+        }
+      },
+      "at": 19.25,
+      "deliver_at": 19.35,
+      "bytes": 278
+    },
+    {
+      "seq": 36,
+      "time": 19.35,
+      "type": "verified",
+      "trace_id": "T004",
+      "result": {
+        "total": 469,
+        "currency": "RUB",
+        "paid": false
+      }
+    },
+    {
+      "seq": 37,
+      "time": 19.4,
+      "type": "message",
+      "trace_id": "T003",
+      "message_id": "M000015",
+      "conversation_id": "T003",
+      "sender": "organizer",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T003"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "slot": [
+            600,
+            630
+          ],
+          "committed": false
+        }
+      },
+      "at": 19.4,
+      "deliver_at": 19.5,
+      "bytes": 271
+    },
+    {
+      "seq": 38,
+      "time": 19.5,
+      "type": "verified",
+      "trace_id": "T003",
+      "result": {
+        "slot": [
+          600,
+          630
+        ],
+        "committed": false
+      }
+    },
+    {
+      "seq": 39,
+      "time": 20.9,
+      "type": "message",
+      "trace_id": "T002",
+      "message_id": "M000016",
+      "conversation_id": "T002",
+      "sender": "documenter",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T002"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "recipient": "Команда проекта (mock)",
+          "draft": "Статус работы 1\nПрототип проверен\nНужна обратная связь",
+          "sent": false
+        }
+      },
+      "at": 20.9,
+      "deliver_at": 21.0,
+      "bytes": 414
+    },
+    {
+      "seq": 40,
+      "time": 21.0,
+      "type": "verified",
+      "trace_id": "T002",
+      "result": {
+        "recipient": "Команда проекта (mock)",
+        "draft": "Статус работы 1\nПрототип проверен\nНужна обратная связь",
+        "sent": false
+      }
+    },
+    {
+      "seq": 41,
+      "time": 22,
+      "type": "external_event",
+      "trace_id": "T005",
+      "event_id": 7,
+      "event_type": "MESSAGE"
+    },
+    {
+      "seq": 42,
+      "time": 22,
+      "type": "candidate",
+      "trace_id": "T005",
+      "source": "telegram:mock:42:T005",
+      "confidence": 0.92
+    },
+    {
+      "seq": 43,
+      "time": 23,
+      "type": "external_event",
+      "trace_id": "T006",
+      "event_id": 8,
+      "event_type": "MESSAGE"
+    },
+    {
+      "seq": 44,
+      "time": 23,
+      "type": "candidate",
+      "trace_id": "T006",
+      "source": "vk:mock:42:T006",
+      "confidence": 0.92
+    },
+    {
+      "seq": 45,
+      "time": 25,
+      "type": "external_event",
+      "trace_id": "T005",
+      "event_id": 9,
+      "event_type": "CONFIRM"
+    },
+    {
+      "seq": 46,
+      "time": 25,
+      "type": "confirmed",
+      "trace_id": "T005",
+      "source": "telegram:mock:42:T005"
+    },
+    {
+      "seq": 47,
+      "time": 25,
+      "type": "message",
+      "trace_id": "T005",
+      "message_id": "M000017",
+      "conversation_id": "T005",
+      "sender": "goal:documents",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T005"
+      ],
+      "payload": {
+        "priority": 2,
+        "deadline": 121,
+        "reason": "Продвижение подтверждённой цели: Подготовить Document Intelligence"
+      },
+      "at": 25,
+      "deliver_at": 25.1,
+      "bytes": 351
+    },
+    {
+      "seq": 48,
+      "time": 25.1,
+      "type": "message",
+      "trace_id": "T005",
+      "message_id": "M000018",
+      "conversation_id": "T005",
+      "sender": "planning_agent",
+      "recipient": "organizer",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T005"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "organizer",
+          "start": 25.2,
+          "end": 31.2,
+          "duration": 6.0,
+          "cost": 2.4,
+          "confidence": 0.98
+        }
+      },
+      "at": 25.1,
+      "deliver_at": 25.2,
+      "bytes": 303
+    },
+    {
+      "seq": 49,
+      "time": 25.2,
+      "type": "message",
+      "trace_id": "T005",
+      "message_id": "M000019",
+      "conversation_id": "T005",
+      "sender": "organizer",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T005"
+      ],
+      "payload": {
+        "agent": "organizer",
+        "start": 25.2,
+        "end": 31.2,
+        "duration": 6.0,
+        "cost": 2.4,
+        "confidence": 0.98
+      },
+      "at": 25.2,
+      "deliver_at": 25.3,
+      "bytes": 288
+    },
+    {
+      "seq": 50,
+      "time": 25.2,
+      "type": "reservation",
+      "trace_id": "T005",
+      "agent": "organizer",
+      "start": 25.2,
+      "end": 31.2,
+      "duration": 6.0,
+      "cost": 2.4,
+      "confidence": 0.98
+    },
+    {
+      "seq": 51,
+      "time": 25.2,
+      "type": "start",
+      "trace_id": "T005",
+      "agent": "organizer"
+    },
+    {
+      "seq": 52,
+      "time": 26,
+      "type": "external_event",
+      "trace_id": "T006",
+      "event_id": 10,
+      "event_type": "CONFIRM"
+    },
+    {
+      "seq": 53,
+      "time": 26,
+      "type": "confirmed",
+      "trace_id": "T006",
+      "source": "vk:mock:42:T006"
+    },
+    {
+      "seq": 54,
+      "time": 26,
+      "type": "message",
+      "trace_id": "T006",
+      "message_id": "M000020",
+      "conversation_id": "T006",
+      "sender": "goal:documents",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T006"
+      ],
+      "payload": {
+        "priority": 2,
+        "deadline": 98,
+        "reason": "Продвижение подтверждённой цели: Подготовить Document Intelligence"
+      },
+      "at": 26,
+      "deliver_at": 26.1,
+      "bytes": 350
+    },
+    {
+      "seq": 55,
+      "time": 26,
+      "type": "external_event",
+      "trace_id": "T007",
+      "event_id": 11,
+      "event_type": "MESSAGE"
+    },
+    {
+      "seq": 56,
+      "time": 26,
+      "type": "candidate",
+      "trace_id": "T007",
+      "source": "telegram:mock:42:T007",
+      "confidence": 0.92
+    },
+    {
+      "seq": 57,
+      "time": 26.1,
+      "type": "message",
+      "trace_id": "T006",
+      "message_id": "M000021",
+      "conversation_id": "T006",
+      "sender": "planning_agent",
+      "recipient": "researcher",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T006"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "researcher",
+          "start": 26.2,
+          "end": 33.35,
+          "duration": 7.15,
+          "cost": 5.005,
+          "confidence": 0.98
+        }
+      },
+      "at": 26.1,
+      "deliver_at": 26.2,
+      "bytes": 309
+    },
+    {
+      "seq": 58,
+      "time": 26.2,
+      "type": "message",
+      "trace_id": "T006",
+      "message_id": "M000022",
+      "conversation_id": "T006",
+      "sender": "researcher",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T006"
+      ],
+      "payload": {
+        "agent": "researcher",
+        "start": 26.2,
+        "end": 33.35,
+        "duration": 7.15,
+        "cost": 5.005,
+        "confidence": 0.98
+      },
+      "at": 26.2,
+      "deliver_at": 26.3,
+      "bytes": 294
+    },
+    {
+      "seq": 59,
+      "time": 26.2,
+      "type": "reservation",
+      "trace_id": "T006",
+      "agent": "researcher",
+      "start": 26.2,
+      "end": 33.35,
+      "duration": 7.15,
+      "cost": 5.005,
+      "confidence": 0.98
+    },
+    {
+      "seq": 60,
+      "time": 26.2,
+      "type": "start",
+      "trace_id": "T006",
+      "agent": "researcher"
+    },
+    {
+      "seq": 61,
+      "time": 27,
+      "type": "external_event",
+      "trace_id": "T007",
+      "event_id": 12,
+      "event_type": "CONFIRM"
+    },
+    {
+      "seq": 62,
+      "time": 27,
+      "type": "confirmed",
+      "trace_id": "T007",
+      "source": "telegram:mock:42:T007"
+    },
+    {
+      "seq": 63,
+      "time": 27,
+      "type": "message",
+      "trace_id": "T007",
+      "message_id": "M000023",
+      "conversation_id": "T007",
+      "sender": "goal:study",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T007"
+      ],
+      "payload": {
+        "priority": 3,
+        "deadline": 134,
+        "reason": "Продвижение подтверждённой цели: Закрыть лабораторные работы"
+      },
+      "at": 27,
+      "deliver_at": 27.1,
+      "bytes": 355
+    },
+    {
+      "seq": 64,
+      "time": 27.1,
+      "type": "message",
+      "trace_id": "T007",
+      "message_id": "M000024",
+      "conversation_id": "T007",
+      "sender": "planning_agent",
+      "recipient": "documenter",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T007"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "documenter",
+          "start": 27.2,
+          "end": 39.55,
+          "duration": 12.35,
+          "cost": 5.5575,
+          "confidence": 0.98
+        }
+      },
+      "at": 27.1,
+      "deliver_at": 27.2,
+      "bytes": 311
+    },
+    {
+      "seq": 65,
+      "time": 27.2,
+      "type": "message",
+      "trace_id": "T007",
+      "message_id": "M000025",
+      "conversation_id": "T007",
+      "sender": "documenter",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T007"
+      ],
+      "payload": {
+        "agent": "documenter",
+        "start": 27.2,
+        "end": 39.55,
+        "duration": 12.35,
+        "cost": 5.5575,
+        "confidence": 0.98
+      },
+      "at": 27.2,
+      "deliver_at": 27.3,
+      "bytes": 296
+    },
+    {
+      "seq": 66,
+      "time": 27.2,
+      "type": "reservation",
+      "trace_id": "T007",
+      "agent": "documenter",
+      "start": 27.2,
+      "end": 39.55,
+      "duration": 12.35,
+      "cost": 5.5575,
+      "confidence": 0.98
+    },
+    {
+      "seq": 67,
+      "time": 27.2,
+      "type": "start",
+      "trace_id": "T007",
+      "agent": "documenter"
+    },
+    {
+      "seq": 68,
+      "time": 28,
+      "type": "external_event",
+      "trace_id": "T008",
+      "event_id": 13,
+      "event_type": "MESSAGE"
+    },
+    {
+      "seq": 69,
+      "time": 28,
+      "type": "candidate",
+      "trace_id": "T008",
+      "source": "telegram:mock:42:T008",
+      "confidence": 0.92
+    },
+    {
+      "seq": 70,
+      "time": 30,
+      "type": "external_event",
+      "trace_id": "T008",
+      "event_id": 14,
+      "event_type": "CONFIRM"
+    },
+    {
+      "seq": 71,
+      "time": 30,
+      "type": "confirmed",
+      "trace_id": "T008",
+      "source": "telegram:mock:42:T008"
+    },
+    {
+      "seq": 72,
+      "time": 30,
+      "type": "message",
+      "trace_id": "T008",
+      "message_id": "M000026",
+      "conversation_id": "T008",
+      "sender": "goal:documents",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T008"
+      ],
+      "payload": {
+        "priority": 2,
+        "deadline": 119,
+        "reason": "Продвижение подтверждённой цели: Подготовить Document Intelligence"
+      },
+      "at": 30,
+      "deliver_at": 30.1,
+      "bytes": 351
+    },
+    {
+      "seq": 73,
+      "time": 30.1,
+      "type": "message",
+      "trace_id": "T008",
+      "message_id": "M000027",
+      "conversation_id": "T008",
+      "sender": "planning_agent",
+      "recipient": "analyst",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T008"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "analyst",
+          "start": 30.2,
+          "end": 39.95,
+          "duration": 9.75,
+          "cost": 5.3625,
+          "confidence": 0.99
+        }
+      },
+      "at": 30.1,
+      "deliver_at": 30.2,
+      "bytes": 304
+    },
+    {
+      "seq": 74,
+      "time": 30.2,
+      "type": "message",
+      "trace_id": "T008",
+      "message_id": "M000028",
+      "conversation_id": "T008",
+      "sender": "analyst",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T008"
+      ],
+      "payload": {
+        "agent": "analyst",
+        "start": 30.2,
+        "end": 39.95,
+        "duration": 9.75,
+        "cost": 5.3625,
+        "confidence": 0.99
+      },
+      "at": 30.2,
+      "deliver_at": 30.3,
+      "bytes": 289
+    },
+    {
+      "seq": 75,
+      "time": 30.2,
+      "type": "reservation",
+      "trace_id": "T008",
+      "agent": "analyst",
+      "start": 30.2,
+      "end": 39.95,
+      "duration": 9.75,
+      "cost": 5.3625,
+      "confidence": 0.99
+    },
+    {
+      "seq": 76,
+      "time": 30.2,
+      "type": "start",
+      "trace_id": "T008",
+      "agent": "analyst"
+    },
+    {
+      "seq": 77,
+      "time": 31.2,
+      "type": "message",
+      "trace_id": "T005",
+      "message_id": "M000029",
+      "conversation_id": "T005",
+      "sender": "organizer",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T005"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "slot": [
+            600,
+            630
+          ],
+          "committed": false
+        }
+      },
+      "at": 31.2,
+      "deliver_at": 31.3,
+      "bytes": 271
+    },
+    {
+      "seq": 78,
+      "time": 31.3,
+      "type": "verified",
+      "trace_id": "T005",
+      "result": {
+        "slot": [
+          600,
+          630
+        ],
+        "committed": false
+      }
+    },
+    {
+      "seq": 79,
+      "time": 33.35,
+      "type": "message",
+      "trace_id": "T006",
+      "message_id": "M000030",
+      "conversation_id": "T006",
+      "sender": "researcher",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T006"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "summary": "Прототип готов; требуется тест задержки. Согласовать критерии приёмки.",
+          "sources": [
+            "local:5:a",
+            "local:5:b"
+          ]
+        }
+      },
+      "at": 33.35,
+      "deliver_at": 33.45,
+      "bytes": 418
+    },
+    {
+      "seq": 80,
+      "time": 33.45,
+      "type": "verified",
+      "trace_id": "T006",
+      "result": {
+        "summary": "Прототип готов; требуется тест задержки. Согласовать критерии приёмки.",
+        "sources": [
+          "local:5:a",
+          "local:5:b"
+        ]
+      }
+    },
+    {
+      "seq": 81,
+      "time": 35,
+      "type": "external_event",
+      "trace_id": "T009",
+      "event_id": 15,
+      "event_type": "MESSAGE"
+    },
+    {
+      "seq": 82,
+      "time": 35,
+      "type": "candidate",
+      "trace_id": "T009",
+      "source": "telegram:mock:42:T009",
+      "confidence": 0.92
+    },
+    {
+      "seq": 83,
+      "time": 36,
+      "type": "external_event",
+      "trace_id": "T009",
+      "event_id": 16,
+      "event_type": "CONFIRM"
+    },
+    {
+      "seq": 84,
+      "time": 36,
+      "type": "confirmed",
+      "trace_id": "T009",
+      "source": "telegram:mock:42:T009"
+    },
+    {
+      "seq": 85,
+      "time": 36,
+      "type": "message",
+      "trace_id": "T009",
+      "message_id": "M000031",
+      "conversation_id": "T009",
+      "sender": "goal:avatar",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T009"
+      ],
+      "payload": {
+        "priority": 3,
+        "deadline": 117,
+        "reason": "Продвижение подтверждённой цели: Подготовить прототип цифрового аватара"
+      },
+      "at": 36,
+      "deliver_at": 36.1,
+      "bytes": 377
+    },
+    {
+      "seq": 86,
+      "time": 36.1,
+      "type": "message",
+      "trace_id": "T009",
+      "message_id": "M000032",
+      "conversation_id": "T009",
+      "sender": "planning_agent",
+      "recipient": "organizer",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T009"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "organizer",
+          "start": 36.2,
+          "end": 45.2,
+          "duration": 9.0,
+          "cost": 3.6,
+          "confidence": 0.98
+        }
+      },
+      "at": 36.1,
+      "deliver_at": 36.2,
+      "bytes": 303
+    },
+    {
+      "seq": 87,
+      "time": 36.2,
+      "type": "message",
+      "trace_id": "T009",
+      "message_id": "M000033",
+      "conversation_id": "T009",
+      "sender": "organizer",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T009"
+      ],
+      "payload": {
+        "agent": "organizer",
+        "start": 36.2,
+        "end": 45.2,
+        "duration": 9.0,
+        "cost": 3.6,
+        "confidence": 0.98
+      },
+      "at": 36.2,
+      "deliver_at": 36.3,
+      "bytes": 288
+    },
+    {
+      "seq": 88,
+      "time": 36.2,
+      "type": "reservation",
+      "trace_id": "T009",
+      "agent": "organizer",
+      "start": 36.2,
+      "end": 45.2,
+      "duration": 9.0,
+      "cost": 3.6,
+      "confidence": 0.98
+    },
+    {
+      "seq": 89,
+      "time": 36.2,
+      "type": "start",
+      "trace_id": "T009",
+      "agent": "organizer"
+    },
+    {
+      "seq": 90,
+      "time": 39.55,
+      "type": "message",
+      "trace_id": "T007",
+      "message_id": "M000034",
+      "conversation_id": "T007",
+      "sender": "documenter",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T007"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "recipient": "Команда проекта (mock)",
+          "draft": "Статус работы 6\nПрототип проверен\nНужна обратная связь",
+          "sent": false
+        }
+      },
+      "at": 39.55,
+      "deliver_at": 39.65,
+      "bytes": 416
+    },
+    {
+      "seq": 91,
+      "time": 39.65,
+      "type": "verified",
+      "trace_id": "T007",
+      "result": {
+        "recipient": "Команда проекта (mock)",
+        "draft": "Статус работы 6\nПрототип проверен\nНужна обратная связь",
+        "sent": false
+      }
+    },
+    {
+      "seq": 92,
+      "time": 39.95,
+      "type": "message",
+      "trace_id": "T008",
+      "message_id": "M000035",
+      "conversation_id": "T008",
+      "sender": "analyst",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T008"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "open_ids": [
+            "B",
+            "C"
+          ],
+          "count": 2
+        }
+      },
+      "at": 39.95,
+      "deliver_at": 40.05,
+      "bytes": 267
+    },
+    {
+      "seq": 93,
+      "time": 40.05,
+      "type": "verified",
+      "trace_id": "T008",
+      "result": {
+        "open_ids": [
+          "B",
+          "C"
+        ],
+        "count": 2
+      }
+    },
+    {
+      "seq": 94,
+      "time": 45.2,
+      "type": "message",
+      "trace_id": "T009",
+      "message_id": "M000036",
+      "conversation_id": "T009",
+      "sender": "organizer",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T009"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "slot": [
+            600,
+            630
+          ],
+          "committed": false
+        }
+      },
+      "at": 45.2,
+      "deliver_at": 45.3,
+      "bytes": 271
+    },
+    {
+      "seq": 95,
+      "time": 45.3,
+      "type": "verified",
+      "trace_id": "T009",
+      "result": {
+        "slot": [
+          600,
+          630
+        ],
+        "committed": false
+      }
+    },
+    {
+      "seq": 96,
+      "time": 50,
+      "type": "external_event",
+      "trace_id": "T010",
+      "event_id": 17,
+      "event_type": "TASK_CONFIRMED"
+    },
+    {
+      "seq": 97,
+      "time": 50,
+      "type": "confirmed",
+      "trace_id": "T010",
+      "source": "manual:mock:42:T010"
+    },
+    {
+      "seq": 98,
+      "time": 50,
+      "type": "message",
+      "trace_id": "T010",
+      "message_id": "M000037",
+      "conversation_id": "T010",
+      "sender": "goal:study",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T010"
+      ],
+      "payload": {
+        "priority": 3,
+        "deadline": 142,
+        "reason": "Продвижение подтверждённой цели: Закрыть лабораторные работы"
+      },
+      "at": 50,
+      "deliver_at": 50.1,
+      "bytes": 355
+    },
+    {
+      "seq": 99,
+      "time": 50.1,
+      "type": "message",
+      "trace_id": "T010",
+      "message_id": "M000038",
+      "conversation_id": "T010",
+      "sender": "planning_agent",
+      "recipient": "documenter",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T010"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "documenter",
+          "start": 50.2,
+          "end": 59.3,
+          "duration": 9.1,
+          "cost": 4.095,
+          "confidence": 0.98
+        }
+      },
+      "at": 50.1,
+      "deliver_at": 50.2,
+      "bytes": 307
+    },
+    {
+      "seq": 100,
+      "time": 50.2,
+      "type": "message",
+      "trace_id": "T010",
+      "message_id": "M000039",
+      "conversation_id": "T010",
+      "sender": "documenter",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T010"
+      ],
+      "payload": {
+        "agent": "documenter",
+        "start": 50.2,
+        "end": 59.3,
+        "duration": 9.1,
+        "cost": 4.095,
+        "confidence": 0.98
+      },
+      "at": 50.2,
+      "deliver_at": 50.3,
+      "bytes": 292
+    },
+    {
+      "seq": 101,
+      "time": 50.2,
+      "type": "reservation",
+      "trace_id": "T010",
+      "agent": "documenter",
+      "start": 50.2,
+      "end": 59.3,
+      "duration": 9.1,
+      "cost": 4.095,
+      "confidence": 0.98
+    },
+    {
+      "seq": 102,
+      "time": 50.2,
+      "type": "start",
+      "trace_id": "T010",
+      "agent": "documenter"
+    },
+    {
+      "seq": 103,
+      "time": 55,
+      "type": "external_event",
+      "trace_id": "T011",
+      "event_id": 18,
+      "event_type": "MESSAGE"
+    },
+    {
+      "seq": 104,
+      "time": 55,
+      "type": "candidate",
+      "trace_id": "T011",
+      "source": "telegram:mock:42:T011",
+      "confidence": 0.92
+    },
+    {
+      "seq": 105,
+      "time": 56,
+      "type": "external_event",
+      "trace_id": "T012",
+      "event_id": 19,
+      "event_type": "MESSAGE"
+    },
+    {
+      "seq": 106,
+      "time": 56,
+      "type": "candidate",
+      "trace_id": "T012",
+      "source": "vk:mock:42:T012",
+      "confidence": 0.92
+    },
+    {
+      "seq": 107,
+      "time": 57,
+      "type": "external_event",
+      "trace_id": "T012",
+      "event_id": 20,
+      "event_type": "MESSAGE"
+    },
+    {
+      "seq": 108,
+      "time": 57,
+      "type": "duplicate",
+      "trace_id": "T012",
+      "source": "vk:mock:42:T012"
+    },
+    {
+      "seq": 109,
+      "time": 57,
+      "type": "external_event",
+      "trace_id": "T013",
+      "event_id": 21,
+      "event_type": "MESSAGE"
+    },
+    {
+      "seq": 110,
+      "time": 57,
+      "type": "candidate",
+      "trace_id": "T013",
+      "source": "telegram:mock:42:T013",
+      "confidence": 0.92
+    },
+    {
+      "seq": 111,
+      "time": 58,
+      "type": "external_event",
+      "trace_id": "T011",
+      "event_id": 22,
+      "event_type": "CONFIRM"
+    },
+    {
+      "seq": 112,
+      "time": 58,
+      "type": "confirmed",
+      "trace_id": "T011",
+      "source": "telegram:mock:42:T011"
+    },
+    {
+      "seq": 113,
+      "time": 58,
+      "type": "message",
+      "trace_id": "T011",
+      "message_id": "M000040",
+      "conversation_id": "T011",
+      "sender": "goal:documents",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T011"
+      ],
+      "payload": {
+        "priority": 2,
+        "deadline": 133,
+        "reason": "Продвижение подтверждённой цели: Подготовить Document Intelligence"
+      },
+      "at": 58,
+      "deliver_at": 58.1,
+      "bytes": 351
+    },
+    {
+      "seq": 114,
+      "time": 58,
+      "type": "external_event",
+      "trace_id": "T012",
+      "event_id": 23,
+      "event_type": "CONFIRM"
+    },
+    {
+      "seq": 115,
+      "time": 58,
+      "type": "confirmed",
+      "trace_id": "T012",
+      "source": "vk:mock:42:T012"
+    },
+    {
+      "seq": 116,
+      "time": 58,
+      "type": "message",
+      "trace_id": "T012",
+      "message_id": "M000041",
+      "conversation_id": "T012",
+      "sender": "goal:volunteer",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T012"
+      ],
+      "payload": {
+        "priority": 1,
+        "deadline": 137,
+        "reason": "Продвижение подтверждённой цели: Подготовить волонтёрскую поездку"
+      },
+      "at": 58,
+      "deliver_at": 58.1,
+      "bytes": 369
+    },
+    {
+      "seq": 117,
+      "time": 58.1,
+      "type": "message",
+      "trace_id": "T011",
+      "message_id": "M000042",
+      "conversation_id": "T011",
+      "sender": "planning_agent",
+      "recipient": "analyst",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T011"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "analyst",
+          "start": 58.2,
+          "end": 68.6,
+          "duration": 10.4,
+          "cost": 5.72,
+          "confidence": 0.99
+        }
+      },
+      "at": 58.1,
+      "deliver_at": 58.2,
+      "bytes": 301
+    },
+    {
+      "seq": 118,
+      "time": 58.2,
+      "type": "message",
+      "trace_id": "T011",
+      "message_id": "M000043",
+      "conversation_id": "T011",
+      "sender": "analyst",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T011"
+      ],
+      "payload": {
+        "agent": "analyst",
+        "start": 58.2,
+        "end": 68.6,
+        "duration": 10.4,
+        "cost": 5.72,
+        "confidence": 0.99
+      },
+      "at": 58.2,
+      "deliver_at": 58.3,
+      "bytes": 286
+    },
+    {
+      "seq": 119,
+      "time": 58.2,
+      "type": "reservation",
+      "trace_id": "T011",
+      "agent": "analyst",
+      "start": 58.2,
+      "end": 68.6,
+      "duration": 10.4,
+      "cost": 5.72,
+      "confidence": 0.99
+    },
+    {
+      "seq": 120,
+      "time": 58.2,
+      "type": "start",
+      "trace_id": "T011",
+      "agent": "analyst"
+    },
+    {
+      "seq": 121,
+      "time": 58.3,
+      "type": "message",
+      "trace_id": "T012",
+      "message_id": "M000044",
+      "conversation_id": "T012",
+      "sender": "planning_agent",
+      "recipient": "organizer",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T012"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "organizer",
+          "start": 58.4,
+          "end": 75.4,
+          "duration": 17.0,
+          "cost": 7.65,
+          "confidence": 0.97
+        }
+      },
+      "at": 58.3,
+      "deliver_at": 58.4,
+      "bytes": 305
+    },
+    {
+      "seq": 122,
+      "time": 58.4,
+      "type": "message",
+      "trace_id": "T012",
+      "message_id": "M000045",
+      "conversation_id": "T012",
+      "sender": "organizer",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T012"
+      ],
+      "payload": {
+        "agent": "organizer",
+        "start": 58.4,
+        "end": 75.4,
+        "duration": 17.0,
+        "cost": 7.65,
+        "confidence": 0.97
+      },
+      "at": 58.4,
+      "deliver_at": 58.5,
+      "bytes": 290
+    },
+    {
+      "seq": 123,
+      "time": 58.4,
+      "type": "reservation",
+      "trace_id": "T012",
+      "agent": "organizer",
+      "start": 58.4,
+      "end": 75.4,
+      "duration": 17.0,
+      "cost": 7.65,
+      "confidence": 0.97
+    },
+    {
+      "seq": 124,
+      "time": 58.4,
+      "type": "start",
+      "trace_id": "T012",
+      "agent": "organizer"
+    },
+    {
+      "seq": 125,
+      "time": 59,
+      "type": "external_event",
+      "trace_id": "T013",
+      "event_id": 24,
+      "event_type": "CONFIRM"
+    },
+    {
+      "seq": 126,
+      "time": 59,
+      "type": "confirmed",
+      "trace_id": "T013",
+      "source": "telegram:mock:42:T013"
+    },
+    {
+      "seq": 127,
+      "time": 59,
+      "type": "message",
+      "trace_id": "T013",
+      "message_id": "M000046",
+      "conversation_id": "T013",
+      "sender": "goal:volunteer",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T013"
+      ],
+      "payload": {
+        "priority": 1,
+        "deadline": 121,
+        "reason": "Продвижение подтверждённой цели: Подготовить волонтёрскую поездку"
+      },
+      "at": 59,
+      "deliver_at": 59.1,
+      "bytes": 369
+    },
+    {
+      "seq": 128,
+      "time": 59,
+      "type": "external_event",
+      "trace_id": "T014",
+      "event_id": 25,
+      "event_type": "MESSAGE"
+    },
+    {
+      "seq": 129,
+      "time": 59,
+      "type": "candidate",
+      "trace_id": "T014",
+      "source": "vk:mock:42:T014",
+      "confidence": 0.92
+    },
+    {
+      "seq": 130,
+      "time": 59.1,
+      "type": "message",
+      "trace_id": "T013",
+      "message_id": "M000047",
+      "conversation_id": "T013",
+      "sender": "planning_agent",
+      "recipient": "generalist",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T013"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "generalist",
+          "start": 59.2,
+          "end": 70.7,
+          "duration": 11.5,
+          "cost": 3.45,
+          "confidence": 0.9
+        }
+      },
+      "at": 59.1,
+      "deliver_at": 59.2,
+      "bytes": 306
+    },
+    {
+      "seq": 131,
+      "time": 59.2,
+      "type": "message",
+      "trace_id": "T013",
+      "message_id": "M000048",
+      "conversation_id": "T013",
+      "sender": "generalist",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T013"
+      ],
+      "payload": {
+        "agent": "generalist",
+        "start": 59.2,
+        "end": 70.7,
+        "duration": 11.5,
+        "cost": 3.45,
+        "confidence": 0.9
+      },
+      "at": 59.2,
+      "deliver_at": 59.3,
+      "bytes": 291
+    },
+    {
+      "seq": 132,
+      "time": 59.2,
+      "type": "reservation",
+      "trace_id": "T013",
+      "agent": "generalist",
+      "start": 59.2,
+      "end": 70.7,
+      "duration": 11.5,
+      "cost": 3.45,
+      "confidence": 0.9
+    },
+    {
+      "seq": 133,
+      "time": 59.2,
+      "type": "start",
+      "trace_id": "T013",
+      "agent": "generalist"
+    },
+    {
+      "seq": 134,
+      "time": 59.3,
+      "type": "message",
+      "trace_id": "T010",
+      "message_id": "M000049",
+      "conversation_id": "T010",
+      "sender": "documenter",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T010"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "recipient": "Команда проекта (mock)",
+          "draft": "Статус работы 9\nПрототип проверен\nНужна обратная связь",
+          "sent": false
+        }
+      },
+      "at": 59.3,
+      "deliver_at": 59.4,
+      "bytes": 414
+    },
+    {
+      "seq": 135,
+      "time": 59.4,
+      "type": "verified",
+      "trace_id": "T010",
+      "result": {
+        "recipient": "Команда проекта (mock)",
+        "draft": "Статус работы 9\nПрототип проверен\nНужна обратная связь",
+        "sent": false
+      }
+    },
+    {
+      "seq": 136,
+      "time": 62,
+      "type": "external_event",
+      "trace_id": "T014",
+      "event_id": 26,
+      "event_type": "CONFIRM"
+    },
+    {
+      "seq": 137,
+      "time": 62,
+      "type": "confirmed",
+      "trace_id": "T014",
+      "source": "vk:mock:42:T014"
+    },
+    {
+      "seq": 138,
+      "time": 62,
+      "type": "message",
+      "trace_id": "T014",
+      "message_id": "M000050",
+      "conversation_id": "T014",
+      "sender": "goal:avatar",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T014"
+      ],
+      "payload": {
+        "priority": 3,
+        "deadline": 164,
+        "reason": "Продвижение подтверждённой цели: Подготовить прототип цифрового аватара"
+      },
+      "at": 62,
+      "deliver_at": 62.1,
+      "bytes": 377
+    },
+    {
+      "seq": 139,
+      "time": 62,
+      "type": "external_event",
+      "trace_id": "T015",
+      "event_id": 27,
+      "event_type": "TASK_CONFIRMED"
+    },
+    {
+      "seq": 140,
+      "time": 62,
+      "type": "confirmed",
+      "trace_id": "T015",
+      "source": "manual:mock:42:T015"
+    },
+    {
+      "seq": 141,
+      "time": 62,
+      "type": "message",
+      "trace_id": "T015",
+      "message_id": "M000051",
+      "conversation_id": "T015",
+      "sender": "goal:avatar",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T015"
+      ],
+      "payload": {
+        "priority": 3,
+        "deadline": 154,
+        "reason": "Продвижение подтверждённой цели: Подготовить прототип цифрового аватара"
+      },
+      "at": 62,
+      "deliver_at": 62.1,
+      "bytes": 377
+    },
+    {
+      "seq": 142,
+      "time": 62.1,
+      "type": "message",
+      "trace_id": "T014",
+      "message_id": "M000052",
+      "conversation_id": "T014",
+      "sender": "planning_agent",
+      "recipient": "analyst",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T014"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "analyst",
+          "start": 68.6,
+          "end": 81.6,
+          "duration": 13.0,
+          "cost": 7.15,
+          "confidence": 0.99
+        }
+      },
+      "at": 62.1,
+      "deliver_at": 62.2,
+      "bytes": 301
+    },
+    {
+      "seq": 143,
+      "time": 62.2,
+      "type": "message",
+      "trace_id": "T014",
+      "message_id": "M000053",
+      "conversation_id": "T014",
+      "sender": "analyst",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T014"
+      ],
+      "payload": {
+        "agent": "analyst",
+        "start": 68.6,
+        "end": 81.6,
+        "duration": 13.0,
+        "cost": 7.15,
+        "confidence": 0.99
+      },
+      "at": 62.2,
+      "deliver_at": 62.3,
+      "bytes": 286
+    },
+    {
+      "seq": 144,
+      "time": 62.2,
+      "type": "reservation",
+      "trace_id": "T014",
+      "agent": "analyst",
+      "start": 68.6,
+      "end": 81.6,
+      "duration": 13.0,
+      "cost": 7.15,
+      "confidence": 0.99
+    },
+    {
+      "seq": 145,
+      "time": 62.3,
+      "type": "message",
+      "trace_id": "T015",
+      "message_id": "M000054",
+      "conversation_id": "T015",
+      "sender": "planning_agent",
+      "recipient": "generalist",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T015"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "generalist",
+          "start": 70.7,
+          "end": 83.35,
+          "duration": 12.65,
+          "cost": 3.795,
+          "confidence": 0.9
+        }
+      },
+      "at": 62.3,
+      "deliver_at": 62.4,
+      "bytes": 309
+    },
+    {
+      "seq": 146,
+      "time": 62.4,
+      "type": "message",
+      "trace_id": "T015",
+      "message_id": "M000055",
+      "conversation_id": "T015",
+      "sender": "generalist",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T015"
+      ],
+      "payload": {
+        "agent": "generalist",
+        "start": 70.7,
+        "end": 83.35,
+        "duration": 12.65,
+        "cost": 3.795,
+        "confidence": 0.9
+      },
+      "at": 62.4,
+      "deliver_at": 62.5,
+      "bytes": 294
+    },
+    {
+      "seq": 147,
+      "time": 62.4,
+      "type": "reservation",
+      "trace_id": "T015",
+      "agent": "generalist",
+      "start": 70.7,
+      "end": 83.35,
+      "duration": 12.65,
+      "cost": 3.795,
+      "confidence": 0.9
+    },
+    {
+      "seq": 148,
+      "time": 68.6,
+      "type": "message",
+      "trace_id": "T011",
+      "message_id": "M000056",
+      "conversation_id": "T011",
+      "sender": "analyst",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T011"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "total": 490,
+          "currency": "RUB",
+          "paid": false
+        }
+      },
+      "at": 68.6,
+      "deliver_at": 68.7,
+      "bytes": 276
+    },
+    {
+      "seq": 149,
+      "time": 68.6,
+      "type": "start",
+      "trace_id": "T014",
+      "agent": "analyst"
+    },
+    {
+      "seq": 150,
+      "time": 68.7,
+      "type": "verified",
+      "trace_id": "T011",
+      "result": {
+        "total": 490,
+        "currency": "RUB",
+        "paid": false
+      }
+    },
+    {
+      "seq": 151,
+      "time": 70,
+      "type": "external_event",
+      "trace_id": "T016",
+      "event_id": 28,
+      "event_type": "MESSAGE"
+    },
+    {
+      "seq": 152,
+      "time": 70,
+      "type": "candidate",
+      "trace_id": "T016",
+      "source": "vk:mock:42:T016",
+      "confidence": 0.92
+    },
+    {
+      "seq": 153,
+      "time": 70.7,
+      "type": "message",
+      "trace_id": "T013",
+      "message_id": "M000057",
+      "conversation_id": "T013",
+      "sender": "generalist",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T013"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "open_ids": [
+            "B"
+          ],
+          "count": 1
+        }
+      },
+      "at": 70.7,
+      "deliver_at": 70.8,
+      "bytes": 264
+    },
+    {
+      "seq": 154,
+      "time": 70.7,
+      "type": "start",
+      "trace_id": "T015",
+      "agent": "generalist"
+    },
+    {
+      "seq": 155,
+      "time": 70.8,
+      "type": "verified",
+      "trace_id": "T013",
+      "result": {
+        "open_ids": [
+          "B"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "seq": 156,
+      "time": 73,
+      "type": "external_event",
+      "trace_id": "T016",
+      "event_id": 29,
+      "event_type": "CONFIRM"
+    },
+    {
+      "seq": 157,
+      "time": 73,
+      "type": "confirmed",
+      "trace_id": "T016",
+      "source": "vk:mock:42:T016"
+    },
+    {
+      "seq": 158,
+      "time": 73,
+      "type": "message",
+      "trace_id": "T016",
+      "message_id": "M000058",
+      "conversation_id": "T016",
+      "sender": "goal:avatar",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T016"
+      ],
+      "payload": {
+        "priority": 3,
+        "deadline": 144,
+        "reason": "Продвижение подтверждённой цели: Подготовить прототип цифрового аватара"
+      },
+      "at": 73,
+      "deliver_at": 73.1,
+      "bytes": 377
+    },
+    {
+      "seq": 159,
+      "time": 73.1,
+      "type": "message",
+      "trace_id": "T016",
+      "message_id": "M000059",
+      "conversation_id": "T016",
+      "sender": "planning_agent",
+      "recipient": "organizer",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T016"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "organizer",
+          "start": 75.4,
+          "end": 85.6,
+          "duration": 10.2,
+          "cost": 4.08,
+          "confidence": 0.98
+        }
+      },
+      "at": 73.1,
+      "deliver_at": 73.2,
+      "bytes": 305
+    },
+    {
+      "seq": 160,
+      "time": 73.2,
+      "type": "message",
+      "trace_id": "T016",
+      "message_id": "M000060",
+      "conversation_id": "T016",
+      "sender": "organizer",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T016"
+      ],
+      "payload": {
+        "agent": "organizer",
+        "start": 75.4,
+        "end": 85.6,
+        "duration": 10.2,
+        "cost": 4.08,
+        "confidence": 0.98
+      },
+      "at": 73.2,
+      "deliver_at": 73.3,
+      "bytes": 290
+    },
+    {
+      "seq": 161,
+      "time": 73.2,
+      "type": "reservation",
+      "trace_id": "T016",
+      "agent": "organizer",
+      "start": 75.4,
+      "end": 85.6,
+      "duration": 10.2,
+      "cost": 4.08,
+      "confidence": 0.98
+    },
+    {
+      "seq": 162,
+      "time": 75.4,
+      "type": "message",
+      "trace_id": "T012",
+      "message_id": "M000061",
+      "conversation_id": "T012",
+      "sender": "organizer",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T012"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "open_ids": [
+            "B",
+            "C"
+          ],
+          "count": 2
+        }
+      },
+      "at": 75.4,
+      "deliver_at": 75.5,
+      "bytes": 267
+    },
+    {
+      "seq": 163,
+      "time": 75.4,
+      "type": "start",
+      "trace_id": "T016",
+      "agent": "organizer"
+    },
+    {
+      "seq": 164,
+      "time": 75.5,
+      "type": "verified",
+      "trace_id": "T012",
+      "result": {
+        "open_ids": [
+          "B",
+          "C"
+        ],
+        "count": 2
+      }
+    },
+    {
+      "seq": 165,
+      "time": 81.6,
+      "type": "message",
+      "trace_id": "T014",
+      "message_id": "M000062",
+      "conversation_id": "T014",
+      "sender": "analyst",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T014"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "total": 499,
+          "currency": "RUB",
+          "paid": false
+        }
+      },
+      "at": 81.6,
+      "deliver_at": 81.7,
+      "bytes": 276
+    },
+    {
+      "seq": 166,
+      "time": 81.7,
+      "type": "verified",
+      "trace_id": "T014",
+      "result": {
+        "total": 499,
+        "currency": "RUB",
+        "paid": false
+      }
+    },
+    {
+      "seq": 167,
+      "time": 83.35,
+      "type": "message",
+      "trace_id": "T015",
+      "message_id": "M000063",
+      "conversation_id": "T015",
+      "sender": "generalist",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T015"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "open_ids": [
+            "B"
+          ],
+          "count": 1
+        }
+      },
+      "at": 83.35,
+      "deliver_at": 83.45,
+      "bytes": 266
+    },
+    {
+      "seq": 168,
+      "time": 83.45,
+      "type": "verified",
+      "trace_id": "T015",
+      "result": {
+        "open_ids": [
+          "B"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "seq": 169,
+      "time": 85.6,
+      "type": "message",
+      "trace_id": "T016",
+      "message_id": "M000064",
+      "conversation_id": "T016",
+      "sender": "organizer",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T016"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "slot": [
+            600,
+            630
+          ],
+          "committed": false
+        }
+      },
+      "at": 85.6,
+      "deliver_at": 85.7,
+      "bytes": 271
+    },
+    {
+      "seq": 170,
+      "time": 85.7,
+      "type": "verified",
+      "trace_id": "T016",
+      "result": {
+        "slot": [
+          600,
+          630
+        ],
+        "committed": false
+      }
+    },
+    {
+      "seq": 171,
+      "time": 107,
+      "type": "external_event",
+      "trace_id": "T017",
+      "event_id": 30,
+      "event_type": "MESSAGE"
+    },
+    {
+      "seq": 172,
+      "time": 107,
+      "type": "candidate",
+      "trace_id": "T017",
+      "source": "telegram:mock:42:T017",
+      "confidence": 0.92
+    },
+    {
+      "seq": 173,
+      "time": 108,
+      "type": "external_event",
+      "trace_id": "T018",
+      "event_id": 31,
+      "event_type": "TASK_CONFIRMED"
+    },
+    {
+      "seq": 174,
+      "time": 108,
+      "type": "confirmed",
+      "trace_id": "T018",
+      "source": "manual:mock:42:T018"
+    },
+    {
+      "seq": 175,
+      "time": 108,
+      "type": "message",
+      "trace_id": "T018",
+      "message_id": "M000065",
+      "conversation_id": "T018",
+      "sender": "goal:study",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T018"
+      ],
+      "payload": {
+        "priority": 3,
+        "deadline": 201,
+        "reason": "Продвижение подтверждённой цели: Закрыть лабораторные работы"
+      },
+      "at": 108,
+      "deliver_at": 108.1,
+      "bytes": 357
+    },
+    {
+      "seq": 176,
+      "time": 108.1,
+      "type": "message",
+      "trace_id": "T018",
+      "message_id": "M000066",
+      "conversation_id": "T018",
+      "sender": "planning_agent",
+      "recipient": "documenter",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T018"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "documenter",
+          "start": 108.2,
+          "end": 116.65,
+          "duration": 8.45,
+          "cost": 3.8025,
+          "confidence": 0.98
+        }
+      },
+      "at": 108.1,
+      "deliver_at": 108.2,
+      "bytes": 314
+    },
+    {
+      "seq": 177,
+      "time": 108.2,
+      "type": "message",
+      "trace_id": "T018",
+      "message_id": "M000067",
+      "conversation_id": "T018",
+      "sender": "documenter",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T018"
+      ],
+      "payload": {
+        "agent": "documenter",
+        "start": 108.2,
+        "end": 116.65,
+        "duration": 8.45,
+        "cost": 3.8025,
+        "confidence": 0.98
+      },
+      "at": 108.2,
+      "deliver_at": 108.3,
+      "bytes": 299
+    },
+    {
+      "seq": 178,
+      "time": 108.2,
+      "type": "reservation",
+      "trace_id": "T018",
+      "agent": "documenter",
+      "start": 108.2,
+      "end": 116.65,
+      "duration": 8.45,
+      "cost": 3.8025,
+      "confidence": 0.98
+    },
+    {
+      "seq": 179,
+      "time": 108.2,
+      "type": "start",
+      "trace_id": "T018",
+      "agent": "documenter"
+    },
+    {
+      "seq": 180,
+      "time": 109,
+      "type": "external_event",
+      "trace_id": "T017",
+      "event_id": 32,
+      "event_type": "CONFIRM"
+    },
+    {
+      "seq": 181,
+      "time": 109,
+      "type": "confirmed",
+      "trace_id": "T017",
+      "source": "telegram:mock:42:T017"
+    },
+    {
+      "seq": 182,
+      "time": 109,
+      "type": "message",
+      "trace_id": "T017",
+      "message_id": "M000068",
+      "conversation_id": "T017",
+      "sender": "goal:documents",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T017"
+      ],
+      "payload": {
+        "priority": 2,
+        "deadline": 218,
+        "reason": "Продвижение подтверждённой цели: Подготовить Document Intelligence"
+      },
+      "at": 109,
+      "deliver_at": 109.1,
+      "bytes": 353
+    },
+    {
+      "seq": 183,
+      "time": 109.1,
+      "type": "message",
+      "trace_id": "T017",
+      "message_id": "M000069",
+      "conversation_id": "T017",
+      "sender": "planning_agent",
+      "recipient": "analyst",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T017"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "analyst",
+          "start": 109.2,
+          "end": 124.8,
+          "duration": 15.6,
+          "cost": 8.58,
+          "confidence": 0.99
+        }
+      },
+      "at": 109.1,
+      "deliver_at": 109.2,
+      "bytes": 305
+    },
+    {
+      "seq": 184,
+      "time": 109.2,
+      "type": "message",
+      "trace_id": "T017",
+      "message_id": "M000070",
+      "conversation_id": "T017",
+      "sender": "analyst",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T017"
+      ],
+      "payload": {
+        "agent": "analyst",
+        "start": 109.2,
+        "end": 124.8,
+        "duration": 15.6,
+        "cost": 8.58,
+        "confidence": 0.99
+      },
+      "at": 109.2,
+      "deliver_at": 109.3,
+      "bytes": 290
+    },
+    {
+      "seq": 185,
+      "time": 109.2,
+      "type": "reservation",
+      "trace_id": "T017",
+      "agent": "analyst",
+      "start": 109.2,
+      "end": 124.8,
+      "duration": 15.6,
+      "cost": 8.58,
+      "confidence": 0.99
+    },
+    {
+      "seq": 186,
+      "time": 109.2,
+      "type": "start",
+      "trace_id": "T017",
+      "agent": "analyst"
+    },
+    {
+      "seq": 187,
+      "time": 114,
+      "type": "external_event",
+      "trace_id": "T019",
+      "event_id": 33,
+      "event_type": "MESSAGE"
+    },
+    {
+      "seq": 188,
+      "time": 114,
+      "type": "candidate",
+      "trace_id": "T019",
+      "source": "telegram:mock:42:T019",
+      "confidence": 0.92
+    },
+    {
+      "seq": 189,
+      "time": 116.65,
+      "type": "message",
+      "trace_id": "T018",
+      "message_id": "M000071",
+      "conversation_id": "T018",
+      "sender": "documenter",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T018"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "recipient": "Команда проекта (mock)",
+          "draft": "Статус работы 17\nПрототип проверен\nНужна обратная связь",
+          "sent": false
+        }
+      },
+      "at": 116.65,
+      "deliver_at": 116.75,
+      "bytes": 419
+    },
+    {
+      "seq": 190,
+      "time": 116.75,
+      "type": "verified",
+      "trace_id": "T018",
+      "result": {
+        "recipient": "Команда проекта (mock)",
+        "draft": "Статус работы 17\nПрототип проверен\nНужна обратная связь",
+        "sent": false
+      }
+    },
+    {
+      "seq": 191,
+      "time": 117,
+      "type": "external_event",
+      "trace_id": "T019",
+      "event_id": 34,
+      "event_type": "CONFIRM"
+    },
+    {
+      "seq": 192,
+      "time": 117,
+      "type": "confirmed",
+      "trace_id": "T019",
+      "source": "telegram:mock:42:T019"
+    },
+    {
+      "seq": 193,
+      "time": 117,
+      "type": "message",
+      "trace_id": "T019",
+      "message_id": "M000072",
+      "conversation_id": "T019",
+      "sender": "goal:study",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T019"
+      ],
+      "payload": {
+        "priority": 3,
+        "deadline": 191,
+        "reason": "Продвижение подтверждённой цели: Закрыть лабораторные работы"
+      },
+      "at": 117,
+      "deliver_at": 117.1,
+      "bytes": 357
+    },
+    {
+      "seq": 194,
+      "time": 117.1,
+      "type": "message",
+      "trace_id": "T019",
+      "message_id": "M000073",
+      "conversation_id": "T019",
+      "sender": "planning_agent",
+      "recipient": "organizer",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T019"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "organizer",
+          "start": 117.2,
+          "end": 136.75,
+          "duration": 19.55,
+          "cost": 8.7975,
+          "confidence": 0.97
+        }
+      },
+      "at": 117.1,
+      "deliver_at": 117.2,
+      "bytes": 313
+    },
+    {
+      "seq": 195,
+      "time": 117.2,
+      "type": "message",
+      "trace_id": "T019",
+      "message_id": "M000074",
+      "conversation_id": "T019",
+      "sender": "organizer",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T019"
+      ],
+      "payload": {
+        "agent": "organizer",
+        "start": 117.2,
+        "end": 136.75,
+        "duration": 19.55,
+        "cost": 8.7975,
+        "confidence": 0.97
+      },
+      "at": 117.2,
+      "deliver_at": 117.3,
+      "bytes": 298
+    },
+    {
+      "seq": 196,
+      "time": 117.2,
+      "type": "reservation",
+      "trace_id": "T019",
+      "agent": "organizer",
+      "start": 117.2,
+      "end": 136.75,
+      "duration": 19.55,
+      "cost": 8.7975,
+      "confidence": 0.97
+    },
+    {
+      "seq": 197,
+      "time": 117.2,
+      "type": "start",
+      "trace_id": "T019",
+      "agent": "organizer"
+    },
+    {
+      "seq": 198,
+      "time": 124.8,
+      "type": "message",
+      "trace_id": "T017",
+      "message_id": "M000075",
+      "conversation_id": "T017",
+      "sender": "analyst",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T017"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "open_ids": [
+            "B"
+          ],
+          "count": 1
+        }
+      },
+      "at": 124.8,
+      "deliver_at": 124.9,
+      "bytes": 263
+    },
+    {
+      "seq": 199,
+      "time": 124.9,
+      "type": "verified",
+      "trace_id": "T017",
+      "result": {
+        "open_ids": [
+          "B"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "seq": 200,
+      "time": 129,
+      "type": "external_event",
+      "trace_id": "T020",
+      "event_id": 35,
+      "event_type": "TASK_CONFIRMED"
+    },
+    {
+      "seq": 201,
+      "time": 129,
+      "type": "confirmed",
+      "trace_id": "T020",
+      "source": "manual:mock:42:T020"
+    },
+    {
+      "seq": 202,
+      "time": 129,
+      "type": "message",
+      "trace_id": "T020",
+      "message_id": "M000076",
+      "conversation_id": "T020",
+      "sender": "goal:avatar",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T020"
+      ],
+      "payload": {
+        "priority": 3,
+        "deadline": 196,
+        "reason": "Продвижение подтверждённой цели: Подготовить прототип цифрового аватара"
+      },
+      "at": 129,
+      "deliver_at": 129.1,
+      "bytes": 379
+    },
+    {
+      "seq": 203,
+      "time": 129.1,
+      "type": "message",
+      "trace_id": "T020",
+      "message_id": "M000077",
+      "conversation_id": "T020",
+      "sender": "planning_agent",
+      "recipient": "documenter",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T020"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "documenter",
+          "start": 129.2,
+          "end": 138.95,
+          "duration": 9.75,
+          "cost": 4.3875,
+          "confidence": 0.98
+        }
+      },
+      "at": 129.1,
+      "deliver_at": 129.2,
+      "bytes": 314
+    },
+    {
+      "seq": 204,
+      "time": 129.2,
+      "type": "message",
+      "trace_id": "T020",
+      "message_id": "M000078",
+      "conversation_id": "T020",
+      "sender": "documenter",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T020"
+      ],
+      "payload": {
+        "agent": "documenter",
+        "start": 129.2,
+        "end": 138.95,
+        "duration": 9.75,
+        "cost": 4.3875,
+        "confidence": 0.98
+      },
+      "at": 129.2,
+      "deliver_at": 129.3,
+      "bytes": 299
+    },
+    {
+      "seq": 205,
+      "time": 129.2,
+      "type": "reservation",
+      "trace_id": "T020",
+      "agent": "documenter",
+      "start": 129.2,
+      "end": 138.95,
+      "duration": 9.75,
+      "cost": 4.3875,
+      "confidence": 0.98
+    },
+    {
+      "seq": 206,
+      "time": 129.2,
+      "type": "start",
+      "trace_id": "T020",
+      "agent": "documenter"
+    },
+    {
+      "seq": 207,
+      "time": 136.75,
+      "type": "message",
+      "trace_id": "T019",
+      "message_id": "M000079",
+      "conversation_id": "T019",
+      "sender": "organizer",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T019"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "open_ids": [
+            "B"
+          ],
+          "count": 1
+        }
+      },
+      "at": 136.75,
+      "deliver_at": 136.85,
+      "bytes": 267
+    },
+    {
+      "seq": 208,
+      "time": 136.85,
+      "type": "verified",
+      "trace_id": "T019",
+      "result": {
+        "open_ids": [
+          "B"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "seq": 209,
+      "time": 138.95,
+      "type": "message",
+      "trace_id": "T020",
+      "message_id": "M000080",
+      "conversation_id": "T020",
+      "sender": "documenter",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T020"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "recipient": "Команда проекта (mock)",
+          "draft": "Статус работы 19\nПрототип проверен\nНужна обратная связь",
+          "sent": false
+        }
+      },
+      "at": 138.95,
+      "deliver_at": 139.05,
+      "bytes": 419
+    },
+    {
+      "seq": 210,
+      "time": 139,
+      "type": "external_event",
+      "trace_id": "T021",
+      "event_id": 36,
+      "event_type": "MESSAGE"
+    },
+    {
+      "seq": 211,
+      "time": 139,
+      "type": "candidate",
+      "trace_id": "T021",
+      "source": "telegram:mock:42:T021",
+      "confidence": 0.92
+    },
+    {
+      "seq": 212,
+      "time": 139,
+      "type": "external_event",
+      "trace_id": "T022",
+      "event_id": 37,
+      "event_type": "TASK_CONFIRMED"
+    },
+    {
+      "seq": 213,
+      "time": 139,
+      "type": "confirmed",
+      "trace_id": "T022",
+      "source": "manual:mock:42:T022"
+    },
+    {
+      "seq": 214,
+      "time": 139,
+      "type": "message",
+      "trace_id": "T022",
+      "message_id": "M000081",
+      "conversation_id": "T022",
+      "sender": "goal:volunteer",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T022"
+      ],
+      "payload": {
+        "priority": 1,
+        "deadline": 248,
+        "reason": "Продвижение подтверждённой цели: Подготовить волонтёрскую поездку"
+      },
+      "at": 139,
+      "deliver_at": 139.1,
+      "bytes": 371
+    },
+    {
+      "seq": 215,
+      "time": 139.05,
+      "type": "verified",
+      "trace_id": "T020",
+      "result": {
+        "recipient": "Команда проекта (mock)",
+        "draft": "Статус работы 19\nПрототип проверен\nНужна обратная связь",
+        "sent": false
+      }
+    },
+    {
+      "seq": 216,
+      "time": 139.1,
+      "type": "message",
+      "trace_id": "T022",
+      "message_id": "M000082",
+      "conversation_id": "T022",
+      "sender": "planning_agent",
+      "recipient": "organizer",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T022"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "organizer",
+          "start": 139.2,
+          "end": 147.6,
+          "duration": 8.4,
+          "cost": 3.36,
+          "confidence": 0.98
+        }
+      },
+      "at": 139.1,
+      "deliver_at": 139.2,
+      "bytes": 308
+    },
+    {
+      "seq": 217,
+      "time": 139.2,
+      "type": "message",
+      "trace_id": "T022",
+      "message_id": "M000083",
+      "conversation_id": "T022",
+      "sender": "organizer",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T022"
+      ],
+      "payload": {
+        "agent": "organizer",
+        "start": 139.2,
+        "end": 147.6,
+        "duration": 8.4,
+        "cost": 3.36,
+        "confidence": 0.98
+      },
+      "at": 139.2,
+      "deliver_at": 139.3,
+      "bytes": 293
+    },
+    {
+      "seq": 218,
+      "time": 139.2,
+      "type": "reservation",
+      "trace_id": "T022",
+      "agent": "organizer",
+      "start": 139.2,
+      "end": 147.6,
+      "duration": 8.4,
+      "cost": 3.36,
+      "confidence": 0.98
+    },
+    {
+      "seq": 219,
+      "time": 139.2,
+      "type": "start",
+      "trace_id": "T022",
+      "agent": "organizer"
+    },
+    {
+      "seq": 220,
+      "time": 141,
+      "type": "external_event",
+      "trace_id": "T021",
+      "event_id": 38,
+      "event_type": "CONFIRM"
+    },
+    {
+      "seq": 221,
+      "time": 141,
+      "type": "confirmed",
+      "trace_id": "T021",
+      "source": "telegram:mock:42:T021"
+    },
+    {
+      "seq": 222,
+      "time": 141,
+      "type": "message",
+      "trace_id": "T021",
+      "message_id": "M000084",
+      "conversation_id": "T021",
+      "sender": "goal:avatar",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T021"
+      ],
+      "payload": {
+        "priority": 3,
+        "deadline": 240,
+        "reason": "Продвижение подтверждённой цели: Подготовить прототип цифрового аватара"
+      },
+      "at": 141,
+      "deliver_at": 141.1,
+      "bytes": 379
+    },
+    {
+      "seq": 223,
+      "time": 141.1,
+      "type": "message",
+      "trace_id": "T021",
+      "message_id": "M000085",
+      "conversation_id": "T021",
+      "sender": "planning_agent",
+      "recipient": "analyst",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T021"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "analyst",
+          "start": 141.2,
+          "end": 149.0,
+          "duration": 7.8,
+          "cost": 4.29,
+          "confidence": 0.99
+        }
+      },
+      "at": 141.1,
+      "deliver_at": 141.2,
+      "bytes": 304
+    },
+    {
+      "seq": 224,
+      "time": 141.2,
+      "type": "message",
+      "trace_id": "T021",
+      "message_id": "M000086",
+      "conversation_id": "T021",
+      "sender": "analyst",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T021"
+      ],
+      "payload": {
+        "agent": "analyst",
+        "start": 141.2,
+        "end": 149.0,
+        "duration": 7.8,
+        "cost": 4.29,
+        "confidence": 0.99
+      },
+      "at": 141.2,
+      "deliver_at": 141.3,
+      "bytes": 289
+    },
+    {
+      "seq": 225,
+      "time": 141.2,
+      "type": "reservation",
+      "trace_id": "T021",
+      "agent": "analyst",
+      "start": 141.2,
+      "end": 149.0,
+      "duration": 7.8,
+      "cost": 4.29,
+      "confidence": 0.99
+    },
+    {
+      "seq": 226,
+      "time": 141.2,
+      "type": "start",
+      "trace_id": "T021",
+      "agent": "analyst"
+    },
+    {
+      "seq": 227,
+      "time": 143,
+      "type": "external_event",
+      "trace_id": "T023",
+      "event_id": 39,
+      "event_type": "TASK_CONFIRMED"
+    },
+    {
+      "seq": 228,
+      "time": 143,
+      "type": "confirmed",
+      "trace_id": "T023",
+      "source": "manual:mock:42:T023"
+    },
+    {
+      "seq": 229,
+      "time": 143,
+      "type": "message",
+      "trace_id": "T023",
+      "message_id": "M000087",
+      "conversation_id": "T023",
+      "sender": "goal:study",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T023"
+      ],
+      "payload": {
+        "priority": 3,
+        "deadline": 251,
+        "reason": "Продвижение подтверждённой цели: Закрыть лабораторные работы"
+      },
+      "at": 143,
+      "deliver_at": 143.1,
+      "bytes": 357
+    },
+    {
+      "seq": 230,
+      "time": 143.1,
+      "type": "message",
+      "trace_id": "T023",
+      "message_id": "M000088",
+      "conversation_id": "T023",
+      "sender": "planning_agent",
+      "recipient": "documenter",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T023"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "documenter",
+          "start": 143.2,
+          "end": 156.2,
+          "duration": 13.0,
+          "cost": 5.85,
+          "confidence": 0.98
+        }
+      },
+      "at": 143.1,
+      "deliver_at": 143.2,
+      "bytes": 311
+    },
+    {
+      "seq": 231,
+      "time": 143.2,
+      "type": "message",
+      "trace_id": "T023",
+      "message_id": "M000089",
+      "conversation_id": "T023",
+      "sender": "documenter",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T023"
+      ],
+      "payload": {
+        "agent": "documenter",
+        "start": 143.2,
+        "end": 156.2,
+        "duration": 13.0,
+        "cost": 5.85,
+        "confidence": 0.98
+      },
+      "at": 143.2,
+      "deliver_at": 143.3,
+      "bytes": 296
+    },
+    {
+      "seq": 232,
+      "time": 143.2,
+      "type": "reservation",
+      "trace_id": "T023",
+      "agent": "documenter",
+      "start": 143.2,
+      "end": 156.2,
+      "duration": 13.0,
+      "cost": 5.85,
+      "confidence": 0.98
+    },
+    {
+      "seq": 233,
+      "time": 143.2,
+      "type": "start",
+      "trace_id": "T023",
+      "agent": "documenter"
+    },
+    {
+      "seq": 234,
+      "time": 147.6,
+      "type": "message",
+      "trace_id": "T022",
+      "message_id": "M000090",
+      "conversation_id": "T022",
+      "sender": "organizer",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T022"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "slot": [
+            600,
+            630
+          ],
+          "committed": false
+        }
+      },
+      "at": 147.6,
+      "deliver_at": 147.7,
+      "bytes": 273
+    },
+    {
+      "seq": 235,
+      "time": 147.7,
+      "type": "verified",
+      "trace_id": "T022",
+      "result": {
+        "slot": [
+          600,
+          630
+        ],
+        "committed": false
+      }
+    },
+    {
+      "seq": 236,
+      "time": 149.0,
+      "type": "message",
+      "trace_id": "T021",
+      "message_id": "M000091",
+      "conversation_id": "T021",
+      "sender": "analyst",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T021"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "total": 520,
+          "currency": "RUB",
+          "paid": false
+        }
+      },
+      "at": 149.0,
+      "deliver_at": 149.1,
+      "bytes": 278
+    },
+    {
+      "seq": 237,
+      "time": 149.1,
+      "type": "verified",
+      "trace_id": "T021",
+      "result": {
+        "total": 520,
+        "currency": "RUB",
+        "paid": false
+      }
+    },
+    {
+      "seq": 238,
+      "time": 150,
+      "type": "external_event",
+      "trace_id": "T024",
+      "event_id": 40,
+      "event_type": "MESSAGE"
+    },
+    {
+      "seq": 239,
+      "time": 150,
+      "type": "candidate",
+      "trace_id": "T024",
+      "source": "telegram:mock:42:T024",
+      "confidence": 0.92
+    },
+    {
+      "seq": 240,
+      "time": 151,
+      "type": "external_event",
+      "trace_id": "T024",
+      "event_id": 41,
+      "event_type": "CONFIRM"
+    },
+    {
+      "seq": 241,
+      "time": 151,
+      "type": "confirmed",
+      "trace_id": "T024",
+      "source": "telegram:mock:42:T024"
+    },
+    {
+      "seq": 242,
+      "time": 151,
+      "type": "message",
+      "trace_id": "T024",
+      "message_id": "M000092",
+      "conversation_id": "T024",
+      "sender": "goal:volunteer",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T024"
+      ],
+      "payload": {
+        "priority": 1,
+        "deadline": 222,
+        "reason": "Продвижение подтверждённой цели: Подготовить волонтёрскую поездку"
+      },
+      "at": 151,
+      "deliver_at": 151.1,
+      "bytes": 371
+    },
+    {
+      "seq": 243,
+      "time": 151,
+      "type": "external_event",
+      "trace_id": "T025",
+      "event_id": 42,
+      "event_type": "MESSAGE"
+    },
+    {
+      "seq": 244,
+      "time": 151,
+      "type": "candidate",
+      "trace_id": "T025",
+      "source": "telegram:mock:42:T025",
+      "confidence": 0.92
+    },
+    {
+      "seq": 245,
+      "time": 151.1,
+      "type": "message",
+      "trace_id": "T024",
+      "message_id": "M000093",
+      "conversation_id": "T024",
+      "sender": "planning_agent",
+      "recipient": "analyst",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T024"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "analyst",
+          "start": 151.2,
+          "end": 158.35,
+          "duration": 7.15,
+          "cost": 3.9325,
+          "confidence": 0.99
+        }
+      },
+      "at": 151.1,
+      "deliver_at": 151.2,
+      "bytes": 308
+    },
+    {
+      "seq": 246,
+      "time": 151.2,
+      "type": "message",
+      "trace_id": "T024",
+      "message_id": "M000094",
+      "conversation_id": "T024",
+      "sender": "analyst",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T024"
+      ],
+      "payload": {
+        "agent": "analyst",
+        "start": 151.2,
+        "end": 158.35,
+        "duration": 7.15,
+        "cost": 3.9325,
+        "confidence": 0.99
+      },
+      "at": 151.2,
+      "deliver_at": 151.3,
+      "bytes": 293
+    },
+    {
+      "seq": 247,
+      "time": 151.2,
+      "type": "reservation",
+      "trace_id": "T024",
+      "agent": "analyst",
+      "start": 151.2,
+      "end": 158.35,
+      "duration": 7.15,
+      "cost": 3.9325,
+      "confidence": 0.99
+    },
+    {
+      "seq": 248,
+      "time": 151.2,
+      "type": "start",
+      "trace_id": "T024",
+      "agent": "analyst"
+    },
+    {
+      "seq": 249,
+      "time": 152,
+      "type": "external_event",
+      "trace_id": "T025",
+      "event_id": 43,
+      "event_type": "CONFIRM"
+    },
+    {
+      "seq": 250,
+      "time": 152,
+      "type": "confirmed",
+      "trace_id": "T025",
+      "source": "telegram:mock:42:T025"
+    },
+    {
+      "seq": 251,
+      "time": 152,
+      "type": "message",
+      "trace_id": "T025",
+      "message_id": "M000095",
+      "conversation_id": "T025",
+      "sender": "goal:documents",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T025"
+      ],
+      "payload": {
+        "priority": 2,
+        "deadline": 217,
+        "reason": "Продвижение подтверждённой цели: Подготовить Document Intelligence"
+      },
+      "at": 152,
+      "deliver_at": 152.1,
+      "bytes": 353
+    },
+    {
+      "seq": 252,
+      "time": 152.1,
+      "type": "message",
+      "trace_id": "T025",
+      "message_id": "M000096",
+      "conversation_id": "T025",
+      "sender": "planning_agent",
+      "recipient": "organizer",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T025"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "organizer",
+          "start": 152.2,
+          "end": 164.95,
+          "duration": 12.75,
+          "cost": 5.7375,
+          "confidence": 0.97
+        }
+      },
+      "at": 152.1,
+      "deliver_at": 152.2,
+      "bytes": 313
+    },
+    {
+      "seq": 253,
+      "time": 152.2,
+      "type": "message",
+      "trace_id": "T025",
+      "message_id": "M000097",
+      "conversation_id": "T025",
+      "sender": "organizer",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T025"
+      ],
+      "payload": {
+        "agent": "organizer",
+        "start": 152.2,
+        "end": 164.95,
+        "duration": 12.75,
+        "cost": 5.7375,
+        "confidence": 0.97
+      },
+      "at": 152.2,
+      "deliver_at": 152.3,
+      "bytes": 298
+    },
+    {
+      "seq": 254,
+      "time": 152.2,
+      "type": "reservation",
+      "trace_id": "T025",
+      "agent": "organizer",
+      "start": 152.2,
+      "end": 164.95,
+      "duration": 12.75,
+      "cost": 5.7375,
+      "confidence": 0.97
+    },
+    {
+      "seq": 255,
+      "time": 152.2,
+      "type": "start",
+      "trace_id": "T025",
+      "agent": "organizer"
+    },
+    {
+      "seq": 256,
+      "time": 154,
+      "type": "external_event",
+      "trace_id": "T026",
+      "event_id": 44,
+      "event_type": "MESSAGE"
+    },
+    {
+      "seq": 257,
+      "time": 154,
+      "type": "candidate",
+      "trace_id": "T026",
+      "source": "vk:mock:42:T026",
+      "confidence": 0.92
+    },
+    {
+      "seq": 258,
+      "time": 156.2,
+      "type": "message",
+      "trace_id": "T023",
+      "message_id": "M000098",
+      "conversation_id": "T023",
+      "sender": "documenter",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T023"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "recipient": "Команда проекта (mock)",
+          "draft": "Статус работы 22\nПрототип проверен\nНужна обратная связь",
+          "sent": false
+        }
+      },
+      "at": 156.2,
+      "deliver_at": 156.3,
+      "bytes": 417
+    },
+    {
+      "seq": 259,
+      "time": 156.3,
+      "type": "verified",
+      "trace_id": "T023",
+      "result": {
+        "recipient": "Команда проекта (mock)",
+        "draft": "Статус работы 22\nПрототип проверен\nНужна обратная связь",
+        "sent": false
+      }
+    },
+    {
+      "seq": 260,
+      "time": 157,
+      "type": "external_event",
+      "trace_id": "T026",
+      "event_id": 45,
+      "event_type": "CONFIRM"
+    },
+    {
+      "seq": 261,
+      "time": 157,
+      "type": "confirmed",
+      "trace_id": "T026",
+      "source": "vk:mock:42:T026"
+    },
+    {
+      "seq": 262,
+      "time": 157,
+      "type": "message",
+      "trace_id": "T026",
+      "message_id": "M000099",
+      "conversation_id": "T026",
+      "sender": "goal:avatar",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T026"
+      ],
+      "payload": {
+        "priority": 3,
+        "deadline": 214,
+        "reason": "Продвижение подтверждённой цели: Подготовить прототип цифрового аватара"
+      },
+      "at": 157,
+      "deliver_at": 157.1,
+      "bytes": 379
+    },
+    {
+      "seq": 263,
+      "time": 157.1,
+      "type": "message",
+      "trace_id": "T026",
+      "message_id": "M000100",
+      "conversation_id": "T026",
+      "sender": "planning_agent",
+      "recipient": "documenter",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T026"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "documenter",
+          "start": 157.2,
+          "end": 163.05,
+          "duration": 5.85,
+          "cost": 2.6325,
+          "confidence": 0.98
+        }
+      },
+      "at": 157.1,
+      "deliver_at": 157.2,
+      "bytes": 314
+    },
+    {
+      "seq": 264,
+      "time": 157.2,
+      "type": "message",
+      "trace_id": "T026",
+      "message_id": "M000101",
+      "conversation_id": "T026",
+      "sender": "documenter",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T026"
+      ],
+      "payload": {
+        "agent": "documenter",
+        "start": 157.2,
+        "end": 163.05,
+        "duration": 5.85,
+        "cost": 2.6325,
+        "confidence": 0.98
+      },
+      "at": 157.2,
+      "deliver_at": 157.3,
+      "bytes": 299
+    },
+    {
+      "seq": 265,
+      "time": 157.2,
+      "type": "reservation",
+      "trace_id": "T026",
+      "agent": "documenter",
+      "start": 157.2,
+      "end": 163.05,
+      "duration": 5.85,
+      "cost": 2.6325,
+      "confidence": 0.98
+    },
+    {
+      "seq": 266,
+      "time": 157.2,
+      "type": "start",
+      "trace_id": "T026",
+      "agent": "documenter"
+    },
+    {
+      "seq": 267,
+      "time": 158.35,
+      "type": "message",
+      "trace_id": "T024",
+      "message_id": "M000102",
+      "conversation_id": "T024",
+      "sender": "analyst",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T024"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "open_ids": [
+            "B",
+            "C"
+          ],
+          "count": 2
+        }
+      },
+      "at": 158.35,
+      "deliver_at": 158.45,
+      "bytes": 269
+    },
+    {
+      "seq": 268,
+      "time": 158.45,
+      "type": "verified",
+      "trace_id": "T024",
+      "result": {
+        "open_ids": [
+          "B",
+          "C"
+        ],
+        "count": 2
+      }
+    },
+    {
+      "seq": 269,
+      "time": 163,
+      "type": "external_event",
+      "trace_id": "T027",
+      "event_id": 46,
+      "event_type": "TASK_CONFIRMED"
+    },
+    {
+      "seq": 270,
+      "time": 163,
+      "type": "confirmed",
+      "trace_id": "T027",
+      "source": "manual:mock:42:T027"
+    },
+    {
+      "seq": 271,
+      "time": 163,
+      "type": "message",
+      "trace_id": "T027",
+      "message_id": "M000103",
+      "conversation_id": "T027",
+      "sender": "goal:documents",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T027"
+      ],
+      "payload": {
+        "priority": 2,
+        "deadline": 258,
+        "reason": "Продвижение подтверждённой цели: Подготовить Document Intelligence"
+      },
+      "at": 163,
+      "deliver_at": 163.1,
+      "bytes": 353
+    },
+    {
+      "seq": 272,
+      "time": 163.05,
+      "type": "message",
+      "trace_id": "T026",
+      "message_id": "M000104",
+      "conversation_id": "T026",
+      "sender": "documenter",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T026"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "recipient": "Команда проекта (mock)",
+          "draft": "Статус работы 25\nПрототип проверен\nНужна обратная связь",
+          "sent": false
+        }
+      },
+      "at": 163.05,
+      "deliver_at": 163.15,
+      "bytes": 419
+    },
+    {
+      "seq": 273,
+      "time": 163.1,
+      "type": "message",
+      "trace_id": "T027",
+      "message_id": "M000105",
+      "conversation_id": "T027",
+      "sender": "planning_agent",
+      "recipient": "analyst",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T027"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "analyst",
+          "start": 163.2,
+          "end": 171.0,
+          "duration": 7.8,
+          "cost": 4.29,
+          "confidence": 0.99
+        }
+      },
+      "at": 163.1,
+      "deliver_at": 163.2,
+      "bytes": 304
+    },
+    {
+      "seq": 274,
+      "time": 163.15,
+      "type": "verified",
+      "trace_id": "T026",
+      "result": {
+        "recipient": "Команда проекта (mock)",
+        "draft": "Статус работы 25\nПрототип проверен\nНужна обратная связь",
+        "sent": false
+      }
+    },
+    {
+      "seq": 275,
+      "time": 163.2,
+      "type": "message",
+      "trace_id": "T027",
+      "message_id": "M000106",
+      "conversation_id": "T027",
+      "sender": "analyst",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T027"
+      ],
+      "payload": {
+        "agent": "analyst",
+        "start": 163.2,
+        "end": 171.0,
+        "duration": 7.8,
+        "cost": 4.29,
+        "confidence": 0.99
+      },
+      "at": 163.2,
+      "deliver_at": 163.3,
+      "bytes": 289
+    },
+    {
+      "seq": 276,
+      "time": 163.2,
+      "type": "reservation",
+      "trace_id": "T027",
+      "agent": "analyst",
+      "start": 163.2,
+      "end": 171.0,
+      "duration": 7.8,
+      "cost": 4.29,
+      "confidence": 0.99
+    },
+    {
+      "seq": 277,
+      "time": 163.2,
+      "type": "start",
+      "trace_id": "T027",
+      "agent": "analyst"
+    },
+    {
+      "seq": 278,
+      "time": 164.95,
+      "type": "message",
+      "trace_id": "T025",
+      "message_id": "M000107",
+      "conversation_id": "T025",
+      "sender": "organizer",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T025"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "open_ids": [
+            "B"
+          ],
+          "count": 1
+        }
+      },
+      "at": 164.95,
+      "deliver_at": 165.05,
+      "bytes": 267
+    },
+    {
+      "seq": 279,
+      "time": 165.05,
+      "type": "verified",
+      "trace_id": "T025",
+      "result": {
+        "open_ids": [
+          "B"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "seq": 280,
+      "time": 166,
+      "type": "external_event",
+      "trace_id": "T028",
+      "event_id": 47,
+      "event_type": "MESSAGE"
+    },
+    {
+      "seq": 281,
+      "time": 166,
+      "type": "candidate",
+      "trace_id": "T028",
+      "source": "telegram:mock:42:T028",
+      "confidence": 0.92
+    },
+    {
+      "seq": 282,
+      "time": 170,
+      "type": "external_event",
+      "trace_id": "T028",
+      "event_id": 48,
+      "event_type": "CONFIRM"
+    },
+    {
+      "seq": 283,
+      "time": 170,
+      "type": "confirmed",
+      "trace_id": "T028",
+      "source": "telegram:mock:42:T028"
+    },
+    {
+      "seq": 284,
+      "time": 170,
+      "type": "message",
+      "trace_id": "T028",
+      "message_id": "M000108",
+      "conversation_id": "T028",
+      "sender": "goal:volunteer",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T028"
+      ],
+      "payload": {
+        "priority": 1,
+        "deadline": 240,
+        "reason": "Продвижение подтверждённой цели: Подготовить волонтёрскую поездку"
+      },
+      "at": 170,
+      "deliver_at": 170.1,
+      "bytes": 371
+    },
+    {
+      "seq": 285,
+      "time": 170.1,
+      "type": "message",
+      "trace_id": "T028",
+      "message_id": "M000109",
+      "conversation_id": "T028",
+      "sender": "planning_agent",
+      "recipient": "documenter",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T028"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "documenter",
+          "start": 170.2,
+          "end": 183.85,
+          "duration": 13.65,
+          "cost": 6.1425,
+          "confidence": 0.98
+        }
+      },
+      "at": 170.1,
+      "deliver_at": 170.2,
+      "bytes": 315
+    },
+    {
+      "seq": 286,
+      "time": 170.2,
+      "type": "message",
+      "trace_id": "T028",
+      "message_id": "M000110",
+      "conversation_id": "T028",
+      "sender": "documenter",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T028"
+      ],
+      "payload": {
+        "agent": "documenter",
+        "start": 170.2,
+        "end": 183.85,
+        "duration": 13.65,
+        "cost": 6.1425,
+        "confidence": 0.98
+      },
+      "at": 170.2,
+      "deliver_at": 170.3,
+      "bytes": 300
+    },
+    {
+      "seq": 287,
+      "time": 170.2,
+      "type": "reservation",
+      "trace_id": "T028",
+      "agent": "documenter",
+      "start": 170.2,
+      "end": 183.85,
+      "duration": 13.65,
+      "cost": 6.1425,
+      "confidence": 0.98
+    },
+    {
+      "seq": 288,
+      "time": 170.2,
+      "type": "start",
+      "trace_id": "T028",
+      "agent": "documenter"
+    },
+    {
+      "seq": 289,
+      "time": 171.0,
+      "type": "message",
+      "trace_id": "T027",
+      "message_id": "M000111",
+      "conversation_id": "T027",
+      "sender": "analyst",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T027"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "total": 538,
+          "currency": "RUB",
+          "paid": false
+        }
+      },
+      "at": 171.0,
+      "deliver_at": 171.1,
+      "bytes": 278
+    },
+    {
+      "seq": 290,
+      "time": 171.1,
+      "type": "verified",
+      "trace_id": "T027",
+      "result": {
+        "total": 538,
+        "currency": "RUB",
+        "paid": false
+      }
+    },
+    {
+      "seq": 291,
+      "time": 173,
+      "type": "external_event",
+      "trace_id": "T029",
+      "event_id": 49,
+      "event_type": "MESSAGE"
+    },
+    {
+      "seq": 292,
+      "time": 173,
+      "type": "candidate",
+      "trace_id": "T029",
+      "source": "vk:mock:42:T029",
+      "confidence": 0.92
+    },
+    {
+      "seq": 293,
+      "time": 174,
+      "type": "external_event",
+      "trace_id": "T029",
+      "event_id": 50,
+      "event_type": "CONFIRM"
+    },
+    {
+      "seq": 294,
+      "time": 174,
+      "type": "confirmed",
+      "trace_id": "T029",
+      "source": "vk:mock:42:T029"
+    },
+    {
+      "seq": 295,
+      "time": 174,
+      "type": "message",
+      "trace_id": "T029",
+      "message_id": "M000112",
+      "conversation_id": "T029",
+      "sender": "goal:volunteer",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T029"
+      ],
+      "payload": {
+        "priority": 1,
+        "deadline": 287,
+        "reason": "Продвижение подтверждённой цели: Подготовить волонтёрскую поездку"
+      },
+      "at": 174,
+      "deliver_at": 174.1,
+      "bytes": 371
+    },
+    {
+      "seq": 296,
+      "time": 174.1,
+      "type": "message",
+      "trace_id": "T029",
+      "message_id": "M000113",
+      "conversation_id": "T029",
+      "sender": "planning_agent",
+      "recipient": "organizer",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T029"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "organizer",
+          "start": 174.2,
+          "end": 186.8,
+          "duration": 12.6,
+          "cost": 5.04,
+          "confidence": 0.98
+        }
+      },
+      "at": 174.1,
+      "deliver_at": 174.2,
+      "bytes": 309
+    },
+    {
+      "seq": 297,
+      "time": 174.2,
+      "type": "message",
+      "trace_id": "T029",
+      "message_id": "M000114",
+      "conversation_id": "T029",
+      "sender": "organizer",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T029"
+      ],
+      "payload": {
+        "agent": "organizer",
+        "start": 174.2,
+        "end": 186.8,
+        "duration": 12.6,
+        "cost": 5.04,
+        "confidence": 0.98
+      },
+      "at": 174.2,
+      "deliver_at": 174.3,
+      "bytes": 294
+    },
+    {
+      "seq": 298,
+      "time": 174.2,
+      "type": "reservation",
+      "trace_id": "T029",
+      "agent": "organizer",
+      "start": 174.2,
+      "end": 186.8,
+      "duration": 12.6,
+      "cost": 5.04,
+      "confidence": 0.98
+    },
+    {
+      "seq": 299,
+      "time": 174.2,
+      "type": "start",
+      "trace_id": "T029",
+      "agent": "organizer"
+    },
+    {
+      "seq": 300,
+      "time": 179,
+      "type": "external_event",
+      "trace_id": "T030",
+      "event_id": 51,
+      "event_type": "MESSAGE"
+    },
+    {
+      "seq": 301,
+      "time": 179,
+      "type": "candidate",
+      "trace_id": "T030",
+      "source": "telegram:mock:42:T030",
+      "confidence": 0.92
+    },
+    {
+      "seq": 302,
+      "time": 183,
+      "type": "external_event",
+      "trace_id": "T030",
+      "event_id": 52,
+      "event_type": "CONFIRM"
+    },
+    {
+      "seq": 303,
+      "time": 183,
+      "type": "confirmed",
+      "trace_id": "T030",
+      "source": "telegram:mock:42:T030"
+    },
+    {
+      "seq": 304,
+      "time": 183,
+      "type": "message",
+      "trace_id": "T030",
+      "message_id": "M000115",
+      "conversation_id": "T030",
+      "sender": "goal:volunteer",
+      "recipient": "planning_agent",
+      "performative": "PROPOSE",
+      "task_ids": [
+        "T030"
+      ],
+      "payload": {
+        "priority": 1,
+        "deadline": 259,
+        "reason": "Продвижение подтверждённой цели: Подготовить волонтёрскую поездку"
+      },
+      "at": 183,
+      "deliver_at": 183.1,
+      "bytes": 371
+    },
+    {
+      "seq": 305,
+      "time": 183.1,
+      "type": "message",
+      "trace_id": "T030",
+      "message_id": "M000116",
+      "conversation_id": "T030",
+      "sender": "planning_agent",
+      "recipient": "researcher",
+      "performative": "REQUEST",
+      "task_ids": [
+        "T030"
+      ],
+      "payload": {
+        "estimate": {
+          "agent": "researcher",
+          "start": 183.2,
+          "end": 194.9,
+          "duration": 11.7,
+          "cost": 8.19,
+          "confidence": 0.98
+        }
+      },
+      "at": 183.1,
+      "deliver_at": 183.2,
+      "bytes": 311
+    },
+    {
+      "seq": 306,
+      "time": 183.2,
+      "type": "message",
+      "trace_id": "T030",
+      "message_id": "M000117",
+      "conversation_id": "T030",
+      "sender": "researcher",
+      "recipient": "planning_agent",
+      "performative": "AGREE",
+      "task_ids": [
+        "T030"
+      ],
+      "payload": {
+        "agent": "researcher",
+        "start": 183.2,
+        "end": 194.9,
+        "duration": 11.7,
+        "cost": 8.19,
+        "confidence": 0.98
+      },
+      "at": 183.2,
+      "deliver_at": 183.3,
+      "bytes": 296
+    },
+    {
+      "seq": 307,
+      "time": 183.2,
+      "type": "reservation",
+      "trace_id": "T030",
+      "agent": "researcher",
+      "start": 183.2,
+      "end": 194.9,
+      "duration": 11.7,
+      "cost": 8.19,
+      "confidence": 0.98
+    },
+    {
+      "seq": 308,
+      "time": 183.2,
+      "type": "start",
+      "trace_id": "T030",
+      "agent": "researcher"
+    },
+    {
+      "seq": 309,
+      "time": 183.85,
+      "type": "message",
+      "trace_id": "T028",
+      "message_id": "M000118",
+      "conversation_id": "T028",
+      "sender": "documenter",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T028"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "recipient": "Команда проекта (mock)",
+          "draft": "Статус работы 27\nПрототип проверен\nНужна обратная связь",
+          "sent": false
+        }
+      },
+      "at": 183.85,
+      "deliver_at": 183.95,
+      "bytes": 419
+    },
+    {
+      "seq": 310,
+      "time": 183.95,
+      "type": "verified",
+      "trace_id": "T028",
+      "result": {
+        "recipient": "Команда проекта (mock)",
+        "draft": "Статус работы 27\nПрототип проверен\nНужна обратная связь",
+        "sent": false
+      }
+    },
+    {
+      "seq": 311,
+      "time": 186.8,
+      "type": "message",
+      "trace_id": "T029",
+      "message_id": "M000119",
+      "conversation_id": "T029",
+      "sender": "organizer",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T029"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "slot": [
+            600,
+            630
+          ],
+          "committed": false
+        }
+      },
+      "at": 186.8,
+      "deliver_at": 186.9,
+      "bytes": 273
+    },
+    {
+      "seq": 312,
+      "time": 186.9,
+      "type": "verified",
+      "trace_id": "T029",
+      "result": {
+        "slot": [
+          600,
+          630
+        ],
+        "committed": false
+      }
+    },
+    {
+      "seq": 313,
+      "time": 194.9,
+      "type": "message",
+      "trace_id": "T030",
+      "message_id": "M000120",
+      "conversation_id": "T030",
+      "sender": "researcher",
+      "recipient": "planning_agent",
+      "performative": "RESULT",
+      "task_ids": [
+        "T030"
+      ],
+      "payload": {
+        "verified_locally": true,
+        "result": {
+          "summary": "Прототип готов; требуется тест задержки. Согласовать критерии приёмки.",
+          "sources": [
+            "local:29:a",
+            "local:29:b"
+          ]
+        }
+      },
+      "at": 194.9,
+      "deliver_at": 195.0,
+      "bytes": 420
+    },
+    {
+      "seq": 314,
+      "time": 195.0,
+      "type": "verified",
+      "trace_id": "T030",
+      "result": {
+        "summary": "Прототип готов; требуется тест задержки. Согласовать критерии приёмки.",
+        "sources": [
+          "local:29:a",
+          "local:29:b"
+        ]
+      }
+    },
+    {
+      "seq": 315,
+      "time": 720,
+      "type": "external_event",
+      "trace_id": "SYSTEM",
+      "event_id": 53,
+      "event_type": "REVIEW"
+    },
+    {
+      "seq": 316,
+      "time": 720,
+      "type": "human_review",
+      "trace_id": "T001",
+      "decision": "APPROVE"
+    },
+    {
+      "seq": 317,
+      "time": 720,
+      "type": "human_review",
+      "trace_id": "T002",
+      "decision": "APPROVE"
+    },
+    {
+      "seq": 318,
+      "time": 720,
+      "type": "human_review",
+      "trace_id": "T003",
+      "decision": "APPROVE"
+    }
+  ]
+}
